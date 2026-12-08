@@ -1,0 +1,6 @@
+﻿# Lokale instellingen (Claude preview-server, editor, systeem)
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
