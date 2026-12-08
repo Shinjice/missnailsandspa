@@ -15,6 +15,7 @@
     "@type": "NailSalon",
     "name": "Miss Nails & Spa",
     "logo": "images/logo.svg",
+    "sameAs": ["https://www.instagram.com/missnailswoensel35a/", "https://www.facebook.com/inwoensel/"],
     "telephone": "+31643834535",
     "email": "missnails.018@gmail.com",
     "address": {
@@ -25,9 +26,10 @@
       "addressCountry": "NL"
     },
     "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "09:00", "closes": "18:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "21:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "10:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "09:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:30", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "17:00" }
     ]
   }
   </script>
@@ -60,9 +62,6 @@
     </symbol>
     <symbol id="icon-facebook" viewBox="0 0 24 24">
       <path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v8h4v-8h3l1-4h-4V8.8c0-.5.3-.8 1-.8z"/>
-    </symbol>
-    <symbol id="icon-tiktok" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M16 3c.4 2.4 2 4 4.5 4.3v3.4c-1.7 0-3.2-.5-4.5-1.4v6.4A5.7 5.7 0 1 1 10.3 10v3.5a2.3 2.3 0 1 0 2.2 2.3V3z"/>
     </symbol>
   </svg>
 
@@ -303,7 +302,7 @@
       </div>
     </section>
 
-    <!-- ============ ACTIE / KORTING ============ -->
+    <!-- ============ ACTIE: VERJAARDAGSKORTING ============ -->
     <section class="promo" aria-labelledby="promo-title">
       <svg class="promo__wave promo__wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 0h1440v30c-120 30-240 50-360 30S840 0 720 20 480 80 360 70 120 20 0 40z"/>
@@ -312,10 +311,10 @@
         <img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=1600&h=900&q=70" width="1600" height="900" loading="lazy" alt="">
       </div>
       <div class="container promo__content" data-reveal>
-        <p class="eyebrow eyebrow--light">Actie van de maand</p>
-        <h2 class="promo__title" id="promo-title">20% korting</h2>
-        <p>Op je eerste BIAB- of gellakbehandeling. Vermeld de code <strong>WELKOM20</strong> bij het boeken via WhatsApp.</p>
-        <a href="#boeken" class="btn btn--light">Claim je korting</a>
+        <p class="eyebrow eyebrow--light">Bent u jarig?</p>
+        <h2 class="promo__title" id="promo-title">10% korting</h2>
+        <p>Op uw behandeling, van 2 dagen vóór tot 2 dagen ná uw verjaardag.</p>
+        <a href="#boeken" class="btn btn--light">Afspraak maken</a>
       </div>
       <svg class="promo__wave promo__wave--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 80h1440V50c-120-30-240-50-360-30S840 80 720 60 480 0 360 10 120 60 0 40z"/>
@@ -520,14 +519,16 @@
           <h2 class="hours__title" id="hours-title">Tijd voor jezelf</h2>
           <p class="hours__status" id="hoursStatus" aria-live="polite"></p>
           <dl class="hours__list" id="hoursList" data-stagger>
-            <div class="hours__row" data-day="1"><dt>Maandag</dt><dd>Gesloten</dd></div>
-            <div class="hours__row" data-day="2" data-open="09:00" data-close="18:00"><dt>Dinsdag</dt><dd>09:00 – 18:00</dd></div>
-            <div class="hours__row" data-day="3" data-open="09:00" data-close="18:00"><dt>Woensdag</dt><dd>09:00 – 18:00</dd></div>
-            <div class="hours__row" data-day="4" data-open="09:00" data-close="21:00"><dt>Donderdag</dt><dd>09:00 – 21:00</dd></div>
-            <div class="hours__row" data-day="5" data-open="09:00" data-close="18:00"><dt>Vrijdag</dt><dd>09:00 – 18:00</dd></div>
-            <div class="hours__row" data-day="6" data-open="09:00" data-close="17:00"><dt>Zaterdag</dt><dd>09:00 – 17:00</dd></div>
-            <div class="hours__row" data-day="0"><dt>Zondag</dt><dd>Gesloten</dd></div>
+            <div class="hours__row" data-day="1" data-open="10:00" data-close="18:00"><dt>Maandag</dt><dd>10:00 – 18:00</dd></div>
+            <div class="hours__row" data-day="2" data-open="09:30" data-close="18:00"><dt>Dinsdag</dt><dd>09:30 – 18:00</dd></div>
+            <div class="hours__row" data-day="3" data-open="09:30" data-close="18:00"><dt>Woensdag</dt><dd>09:30 – 18:00</dd></div>
+            <div class="hours__row" data-day="4" data-open="09:30" data-close="18:00"><dt>Donderdag</dt><dd>09:30 – 18:00</dd></div>
+            <div class="hours__row" data-day="5" data-open="09:30" data-close="20:00"><dt>Vrijdag</dt><dd>09:30 – 20:00</dd></div>
+            <div class="hours__row" data-day="6" data-open="09:30" data-close="17:00"><dt>Zaterdag</dt><dd>09:30 – 17:00</dd></div>
+            <!-- data-koopzondag: alleen open op de eerste en laatste zondag van de maand (zie script.js) -->
+            <div class="hours__row" data-day="0" data-open="12:00" data-close="17:00" data-koopzondag><dt>Zondag</dt><dd>Koopzondag 12:00 – 17:00</dd></div>
           </dl>
+          <p class="hours__note">Op zondag zijn we alleen open op koopzondag: de eerste en laatste zondag van de maand.</p>
           <a href="#boeken" class="btn btn--light">Boek je afspraak</a>
         </div>
       </div>
@@ -634,9 +635,9 @@
                 <label for="bookTime">Voorkeurstijd</label>
                 <select id="bookTime" name="time">
                   <option>Geen voorkeur</option>
-                  <option>Ochtend (09:00 – 12:00)</option>
+                  <option>Ochtend (tot 12:00)</option>
                   <option>Middag (12:00 – 17:00)</option>
-                  <option>Avond (donderdag tot 21:00)</option>
+                  <option>Avond (vrijdag tot 20:00)</option>
                 </select>
               </div>
             </div>
@@ -742,55 +743,40 @@
       </div>
     </section>
 
-    <!-- ============ INSTAGRAM + NIEUWSBRIEF ============ -->
+    <!-- ============ INSTAGRAM ============ -->
     <section class="section insta" id="instagram">
       <div class="container">
         <header class="section__header" data-reveal>
           <p class="eyebrow">Volg ons</p>
-          <h2 class="section__title"><a href="https://instagram.com/" target="_blank" rel="noopener" class="insta__handle">@missnailsspa</a> op Instagram</h2>
+          <h2 class="section__title"><a href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" class="insta__handle">@missnailswoensel35a</a> op Instagram</h2>
         </header>
       </div>
 
       <div class="insta__grid" data-stagger>
-        <a class="insta__item" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
           <img src="https://images.unsplash.com/photo-1748163432725-454f46f68340?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
           <img src="https://images.unsplash.com/photo-1735236007245-9dc6e28bbe56?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
           <img src="https://images.unsplash.com/photo-1759526997116-c8f4f2431869?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
           <img src="https://images.unsplash.com/photo-1770210257340-dc2b0f44642a?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
           <img src="https://images.unsplash.com/photo-1630843599725-32ead7671867?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
           <img src="https://images.unsplash.com/photo-1688583417770-ff6cc18071dc?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-      </div>
-
-      <div class="container">
-        <div class="newsletter" data-reveal="scale">
-          <div>
-            <h3 class="newsletter__title">Blijf op de hoogte</h3>
-            <p>Ontvang als eerste onze acties, nieuwe kleuren en last-minute plekken.</p>
-          </div>
-          <form class="newsletter__form" id="newsletterForm" novalidate>
-            <label for="newsEmail" class="sr-only">E-mailadres</label>
-            <input type="email" id="newsEmail" name="email" placeholder="Je e-mailadres" autocomplete="email" required aria-describedby="newsMessage">
-            <button type="submit" class="btn btn--primary">Aanmelden</button>
-            <p class="newsletter__message" id="newsMessage" role="status" aria-live="polite"></p>
-          </form>
-        </div>
       </div>
     </section>
 
@@ -805,9 +791,8 @@
         </a>
         <p>Jouw nagelstudio in Eindhoven voor gellak, BIAB, acryl, nail art en verwennerij van top tot teen.</p>
         <ul class="socials">
-          <li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon-brand" aria-hidden="true"><use href="#icon-instagram"/></svg></a></li>
-          <li><a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon-brand" aria-hidden="true"><use href="#icon-facebook"/></svg></a></li>
-          <li><a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icon-brand" aria-hidden="true"><use href="#icon-tiktok"/></svg></a></li>
+          <li><a href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon-brand" aria-hidden="true"><use href="#icon-instagram"/></svg></a></li>
+          <li><a href="https://www.facebook.com/inwoensel/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon-brand" aria-hidden="true"><use href="#icon-facebook"/></svg></a></li>
           <li><a href="#" data-whatsapp aria-label="WhatsApp"><svg class="icon-brand" aria-hidden="true"><use href="#icon-whatsapp"/></svg></a></li>
         </ul>
       </div>
@@ -836,10 +821,11 @@
       <div class="footer__col">
         <h3>Openingstijden</h3>
         <ul>
-          <li>Di – Vr: 09:00 – 18:00</li>
-          <li>Do: koopavond tot 21:00</li>
-          <li>Za: 09:00 – 17:00</li>
-          <li>Zo &amp; ma: gesloten</li>
+          <li>Ma: 10:00 – 18:00</li>
+          <li>Di – Do: 09:30 – 18:00</li>
+          <li>Vr: 09:30 – 20:00</li>
+          <li>Za: 09:30 – 17:00</li>
+          <li>Zo: koopzondag 12:00 – 17:00<br>(eerste en laatste zondag van de maand)</li>
         </ul>
       </div>
     </div>

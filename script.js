@@ -39,7 +39,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initOpeningHours();
   initAccordion();
   initBookingForm();
-  initNewsletter();
   initMap();
   initWhatsAppLinks();
   initBackToTop();
@@ -560,43 +559,55 @@ function initReviews() {
 }
 
 /* ---------- Openingstijden: vandaag + open/gesloten ---------- */
+
+// Koopzondag = eerste of laatste zondag van de maand
+function isKoopzondag(date) {
+  if (date.getDay() !== 0) return false;
+  const daysInMonth = new Date(date.getFullYear(), date.getMonth() + 1, 0).getDate();
+  return date.getDate() <= 7 || date.getDate() + 7 > daysInMonth;
+}
+
+// Openingstijden voor een bepaalde datum, uit de lijst in index.html (null = gesloten)
+function hoursFor(date) {
+  const row = $(`.hours__row[data-day="${date.getDay()}"]`);
+  if (!row?.dataset.open) return null;
+  if (row.hasAttribute("data-koopzondag") && !isKoopzondag(date)) return null;
+  return { open: row.dataset.open, close: row.dataset.close };
+}
+
 function initOpeningHours() {
-  const rows = $$(".hours__row");
   const status = $("#hoursStatus");
   const dayNames = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
 
   // Huidige tijd in Nederland, ongeacht de tijdzone van de bezoeker
   const now = new Date(new Date().toLocaleString("en-US", { timeZone: CONFIG.timeZone }));
-  const today = now.getDay();
   const minutesNow = now.getHours() * 60 + now.getMinutes();
   const toMinutes = (time) => {
     const [h, m] = time.split(":").map(Number);
     return h * 60 + m;
   };
-  const rowFor = (day) => rows.find((row) => Number(row.dataset.day) === day);
 
-  const todayRow = rowFor(today);
-  todayRow?.classList.add("is-today");
+  $(`.hours__row[data-day="${now.getDay()}"]`)?.classList.add("is-today");
 
-  const { open, close } = todayRow?.dataset ?? {};
-  if (open && minutesNow >= toMinutes(open) && minutesNow < toMinutes(close)) {
-    status.textContent = `Nu geopend · tot ${close}`;
+  const today = hoursFor(now);
+  if (today && minutesNow >= toMinutes(today.open) && minutesNow < toMinutes(today.close)) {
+    status.textContent = `Nu geopend · tot ${today.close}`;
     status.classList.add("is-open");
     return;
   }
 
   status.classList.add("is-closed");
-  if (open && minutesNow < toMinutes(open)) {
-    status.textContent = `Nu gesloten · opent vandaag om ${open}`;
+  if (today && minutesNow < toMinutes(today.open)) {
+    status.textContent = `Nu gesloten · opent vandaag om ${today.open}`;
     return;
   }
 
-  for (let i = 1; i <= 7; i++) {
-    const day = (today + i) % 7;
-    const next = rowFor(day);
-    if (next?.dataset.open) {
-      const when = i === 1 ? "morgen" : dayNames[day];
-      status.textContent = `Nu gesloten · opent ${when} om ${next.dataset.open}`;
+  for (let i = 1; i <= 14; i++) {
+    const date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i);
+    const hours = hoursFor(date);
+    if (hours) {
+      const when = i === 1 ? "morgen" : dayNames[date.getDay()];
+      status.textContent = `Nu gesloten · opent ${when} om ${hours.open}`;
       return;
     }
   }
@@ -647,16 +658,15 @@ function initBookingForm() {
   const todayIso = new Date().toLocaleDateString("sv-SE", { timeZone: CONFIG.timeZone });
   dateInput.min = todayIso;
 
-  const closedDays = [0, 1]; // zondag en maandag
-
   const validators = {
     bookName: (value) => (value.trim().length < 2 ? "Vul je naam in." : ""),
     bookService: (value) => (!value ? "Kies een behandeling." : ""),
     bookDate: (value) => {
       if (!value) return "Kies een voorkeursdatum.";
       if (value < todayIso) return "Kies een datum vanaf vandaag.";
-      const day = new Date(`${value}T12:00`).getDay();
-      if (closedDays.includes(day)) return "Op zondag en maandag zijn we gesloten. Kies een andere dag.";
+      if (!hoursFor(new Date(`${value}T12:00`))) {
+        return "Op zondag zijn we alleen open op koopzondag (eerste en laatste zondag van de maand). Kies een andere dag.";
+      }
       return "";
     },
   };
@@ -704,32 +714,6 @@ function initBookingForm() {
     if (note) lines.push(`Opmerking: ${note}`);
 
     window.open(whatsappUrl(lines.join("\n")), "_blank", "noopener");
-  });
-}
-
-/* ---------- Nieuwsbrief (dummy) ---------- */
-function initNewsletter() {
-  const form = $("#newsletterForm");
-  const input = $("#newsEmail");
-  const message = $("#newsMessage");
-
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim());
-
-    message.classList.toggle("is-error", !valid);
-    message.classList.toggle("is-success", valid);
-    input.setAttribute("aria-invalid", String(!valid));
-
-    if (!valid) {
-      message.textContent = "Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.";
-      input.focus();
-      return;
-    }
-
-    // TODO: koppel hier je nieuwsbriefdienst (bijv. Mailchimp of Laposta)
-    message.textContent = "Bedankt! Je bent aangemeld voor onze nieuwsbrief.";
-    form.reset();
   });
 }
 

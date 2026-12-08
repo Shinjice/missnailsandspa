@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Miss Nails &amp; Spa — Brandbook</title>
+  <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
+  <!--
+    HOE PAS JE DIT BRANDBOOK AAN?
+    0. Dit bestand is tegelijk de webpagina (website/brandbook/) en de bron van de PDF.
+    1. Elke pagina is een <section class="page">…</section>. Kopieer een bestaande pagina
+       (of de lege sjabloonpagina helemaal onderaan dit bestand) en pas de tekst aan.
+    2. Paginanummers lopen automatisch door. Vergeet niet de inhoudsopgave (pagina 2) bij te werken.
+    3. Maak een nieuwe PDF met make-pdf.ps1 in deze map (rechtsklik > Uitvoeren met PowerShell),
+       of open dit bestand in Chrome en kies Afdrukken > Opslaan als PDF (liggend, marges: geen,
+       achtergrondafbeeldingen aan).
+    4. Werk het versieoverzicht op de laatste pagina bij.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Italianno&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+  <link rel="stylesheet" href="brandbook.css">
+</head>
+<body>
+
+  <!-- Balk bovenaan, alleen op het scherm (niet in de PDF) -->
+  <nav class="webbar" aria-label="Brandbook">
+    <a href="../" class="webbar__back">← Naar de website</a>
+    <span class="webbar__title">Brandbook · Miss Nails &amp; Spa</span>
+    <a href="Miss-Nails-Spa-Brandbook.pdf" class="webbar__pdf" download>Download PDF</a>
+  </nav>
+
+  <!-- ===================== OMSLAG ===================== -->
+  <section class="page page--cover">
+    <div class="cover__brand">
+      <img src="logos/logo-mist-op-forest.svg" alt="Miss Nails &amp; Spa">
+    </div>
+    <div class="cover__text">
+      <p class="cover__label">Huisstijlgids</p>
+      <h1 class="cover__title">Brandbook <em>Miss Nails &amp; Spa</em></h1>
+      <p class="cover__meta">
+        Versie 1.0 · december 2026<br>
+        Winkelcentrum Woensel 35a · 5625 AC Eindhoven
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== INHOUD ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <h2 class="page__title">Inhoud</h2>
+    </header>
+    <ol class="toc">
+      <li><span>01</span>Introductie<span>p. 03</span></li>
+      <li><span>02</span>Ons merk<span>p. 04</span></li>
+      <li><span>03</span>Het logo<span>p. 05</span></li>
+      <li><span>04</span>Ruimte &amp; formaat<span>p. 06</span></li>
+      <li><span>05</span>Logo in kleur<span>p. 07</span></li>
+      <li><span>06</span>Logogebruik<span>p. 08</span></li>
+      <li><span>07</span>Kleurenpalet<span>p. 09</span></li>
+      <li><span>08</span>Ondersteunende kleuren<span>p. 10</span></li>
+      <li><span>09</span>Kleurcombinaties<span>p. 11</span></li>
+      <li><span>10</span>Lettertypes<span>p. 12</span></li>
+      <li><span>11</span>Typografische opbouw<span>p. 13</span></li>
+      <li><span>12</span>Tone of voice<span>p. 14</span></li>
+      <li><span>13</span>Beeldtaal<span>p. 15</span></li>
+      <li><span>14</span>Vormen &amp; elementen<span>p. 16</span></li>
+      <li><span>15</span>Gegevens &amp; versies<span>p. 17</span></li>
+    </ol>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 01 INTRODUCTIE ===================== -->
+  <section class="page page--dark">
+    <header class="page__head">
+      <span class="page__num">01</span>
+      <h2 class="page__title">Introductie</h2>
+    </header>
+    <div class="grid grid--2-1">
+      <div>
+        <p class="lead">Dit brandbook beschrijft hoe Miss Nails &amp; Spa eruitziet, klinkt en voelt. Zo herkennen klanten ons direct, of ze nu onze website bezoeken, een prijslijst in handen hebben of een bericht op Instagram zien.</p>
+        <p style="margin-top:6mm; max-width:150mm" class="muted">Gebruik deze gids bij alles wat je maakt voor de salon: de website, social media, flyers, prijslijsten, cadeaubonnen, visitekaartjes en de inrichting van de studio. Twijfel je? Kies dan altijd voor rust, ruimte en het groene palet.</p>
+      </div>
+      <div>
+        <h4>Wat staat erin</h4>
+        <ul class="list">
+          <li>Het logo en hoe je het gebruikt</li>
+          <li>Kleuren, met codes voor scherm en drukwerk</li>
+          <li>Veilige kleurcombinaties voor leesbare tekst</li>
+          <li>Lettertypes: welke, waarom en wanneer</li>
+          <li>Schrijfstijl, beeldtaal en vormen</li>
+        </ul>
+        <h4 style="margin-top:6mm">Een levend document</h4>
+        <p class="small muted">Dit brandbook groeit mee met de salon. Nieuwe onderdelen, zoals cadeaubonnen of social-media-sjablonen, kun je later toevoegen. Werk dan ook het versieoverzicht achterin bij.</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 02 ONS MERK ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">02</span>
+      <h2 class="page__title">Ons <em>merk</em></h2>
+    </header>
+    <div class="grid grid--2" style="margin-bottom:8mm">
+      <div>
+        <h4>Missie</h4>
+        <p class="lead" style="font-size:12.5pt">Iedereen verdient een moment voor zichzelf. Bij Miss Nails &amp; Spa krijg je verzorgde, mooie nagels in een rustige, persoonlijke studio, midden in Woensel.</p>
+      </div>
+      <div>
+        <h4>Onze belofte</h4>
+        <p>Vakkundig werk, eerlijke prijzen en aandacht voor jou. Je loopt de deur uit met nagels waar je blij van wordt, en met een week garantie.</p>
+        <h4 style="margin-top:5mm">Persoonlijkheid</h4>
+        <p>Zacht, verzorgd, vriendelijk en toegankelijk. Stijlvol, maar nooit afstandelijk.</p>
+      </div>
+    </div>
+    <h4>Kernwaarden</h4>
+    <div class="grid grid--4 grid--tight">
+      <div class="value"><div class="value__icon">I</div><h3>Verzorgd</h3><p class="small muted">Precies werk, schone materialen en oog voor detail.</p></div>
+      <div class="value"><div class="value__icon">II</div><h3>Persoonlijk</h3><p class="small muted">We luisteren en denken mee over kleur, vorm en stijl.</p></div>
+      <div class="value"><div class="value__icon">III</div><h3>Rustgevend</h3><p class="small muted">Even ontsnappen aan de drukte: een moment voor jezelf.</p></div>
+      <div class="value"><div class="value__icon">IV</div><h3>Toegankelijk</h3><p class="small muted">Eerlijke prijzen, makkelijk boeken via WhatsApp.</p></div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 03 HET LOGO ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">03</span>
+      <h2 class="page__title">Het <em>logo</em></h2>
+    </header>
+    <div class="grid grid--2-1">
+      <div class="logo-stage">
+        <img src="logos/logo-primair-op-wit.svg" alt="Primair logo Miss Nails &amp; Spa">
+      </div>
+      <div>
+        <p>Het logo is het belangrijkste herkenningsteken van de salon. Gebruik altijd de originele bestanden en teken het logo nooit zelf na.</p>
+        <h4 style="margin-top:6mm">Opbouw</h4>
+        <ul class="list">
+          <li><strong>Vleugels</strong> staan voor lichtheid, vrijheid en je even laten verwennen.</li>
+          <li><strong>"Miss"</strong> in een sierlijk handschrift met een <strong>hartje</strong>: vrouwelijk en persoonlijk.</li>
+          <li><strong>"Nails &amp; Spa"</strong> in een rustige, ronde schreefloze letter: duidelijk en leesbaar.</li>
+          <li>Het <strong>nagellakflesje</strong> met sterretje en de <strong>boog</strong> eronder maken het geheel af als een glimlach.</li>
+        </ul>
+        <h4 style="margin-top:6mm">Bestanden</h4>
+        <p class="small muted">images/logo.svg (website, op wit)<br>images/logo-footer.svg (op pistache)<br>brandbook/logos/ (alle kleurvarianten)</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 04 RUIMTE & FORMAAT ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">04</span>
+      <h2 class="page__title">Ruimte &amp; <em>formaat</em></h2>
+    </header>
+    <div class="grid grid--2">
+      <div>
+        <div class="clearspace">
+          <div class="clearspace__box">
+            <span class="clearspace__x">x</span>
+            <img src="logos/logo-primair-op-wit.svg" alt="">
+          </div>
+        </div>
+        <h4 style="margin-top:5mm">Vrije ruimte</h4>
+        <p>Houd rondom het logo altijd een lege zone vrij van tekst, randen en andere beelden. De minimale ruimte <em>x</em> is de hoogte van het nagellakflesje in het logo.</p>
+      </div>
+      <div>
+        <h4>Minimale grootte</h4>
+        <div class="min-sizes">
+          <figure><img src="logos/logo-primair-op-wit.svg" alt="" style="width:30mm">Drukwerk: 30 mm breed</figure>
+          <figure><img src="logos/logo-primair-op-wit.svg" alt="" style="width:24mm">Scherm: 90 px breed</figure>
+        </div>
+        <p style="margin-top:5mm">Kleiner wordt de tekst "Nails &amp; Spa" onleesbaar. Op de website staat het logo in de navigatie op 56 tot 74 px hoog.</p>
+        <h4 style="margin-top:6mm">Klein gebruik</h4>
+        <p class="muted">Voor heel kleine toepassingen (zoals een favicon of profielfoto) werkt het volledige logo minder goed. Laat hiervoor een vereenvoudigd beeldmerk maken, bijvoorbeeld alleen de vleugels met het flesje.</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 05 LOGO IN KLEUR ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">05</span>
+      <h2 class="page__title">Logo in <em>kleur</em></h2>
+    </header>
+    <div class="grid grid--4 grid--tight">
+      <div class="variant">
+        <div class="variant__stage" style="background:#ffffff"><img src="logos/logo-primair-op-wit.svg" alt=""></div>
+        <div class="variant__info"><strong>Primair op wit</strong>Standaard. Website, drukwerk, documenten. Contrast 6,6 : 1</div>
+      </div>
+      <div class="variant">
+        <div class="variant__stage" style="background:#f7ffe5"><img src="logos/logo-primair-op-mist.svg" alt=""></div>
+        <div class="variant__info"><strong>Primair op mist</strong>Op de lichte achtergrond van de website. Contrast 6,4 : 1</div>
+      </div>
+      <div class="variant">
+        <div class="variant__stage" style="background:#e1ecc8"><img src="logos/logo-primair-op-pistache.svg" alt=""></div>
+        <div class="variant__info"><strong>Primair op pistache</strong>Footer, kaartjes, verpakking. Contrast 5,3 : 1</div>
+      </div>
+      <div class="variant">
+        <div class="variant__stage" style="background:#f7ffe5"><img src="logos/logo-forest-op-mist.svg" alt=""></div>
+        <div class="variant__info"><strong>Bosgroen, één kleur</strong>Als een rustigere, donkere versie nodig is. Contrast 12,6 : 1</div>
+      </div>
+      <div class="variant">
+        <div class="variant__stage" style="background:#24352a"><img src="logos/logo-mist-op-forest.svg" alt=""></div>
+        <div class="variant__info"><strong>Mist op bosgroen</strong>Donkere vlakken, omslagen, social media. Contrast 12,6 : 1</div>
+      </div>
+      <div class="variant">
+        <div class="variant__stage" style="background:#4a7a4c"><img src="logos/logo-wit-op-salie.svg" alt=""></div>
+        <div class="variant__info"><strong>Wit op saliegroen</strong>Op de merkkleur, bijv. stickers of tasjes. Contrast 5,0 : 1</div>
+      </div>
+      <div class="variant">
+        <div class="variant__stage" style="background:#ffffff"><img src="logos/logo-zwart-op-wit.svg" alt=""></div>
+        <div class="variant__info"><strong>Zwart op wit</strong>Alleen als kleur niet kan: fax, stempel, zwart-wit print.</div>
+      </div>
+      <div class="variant">
+        <div class="variant__stage" style="background:#111111"><img src="logos/logo-wit-op-zwart.svg" alt=""></div>
+        <div class="variant__info"><strong>Wit op zwart</strong>Alleen voor zwart-wit toepassingen op donker.</div>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:4mm">Het logo heeft kleine binnenvormen (zoals het sterretje op het flesje) die in de achtergrondkleur zijn ingekleurd. Gebruik daarom altijd de variant die bij de achtergrond hoort. Contrast = logo tegen achtergrond, gemeten volgens WCAG; minimaal 3 : 1 voor beeldmerken.</p>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 06 LOGOGEBRUIK ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">06</span>
+      <h2 class="page__title">Logo<em>gebruik</em></h2>
+    </header>
+    <div class="grid grid--4 grid--tight">
+      <div class="rule rule--do">
+        <div class="rule__stage" style="background:#ffffff"><img src="logos/logo-primair-op-wit.svg" alt=""></div>
+        <p class="rule__label"><span class="rule__mark">✓</span>Gebruik het originele logo met genoeg vrije ruimte.</p>
+      </div>
+      <div class="rule rule--do">
+        <div class="rule__stage" style="background:#24352a"><img src="logos/logo-mist-op-forest.svg" alt=""></div>
+        <p class="rule__label"><span class="rule__mark">✓</span>Kies op donker de lichte variant die erbij hoort.</p>
+      </div>
+      <div class="rule rule--do">
+        <div class="rule__stage" style="background:url('https://images.unsplash.com/photo-1604654894611-6973b376cbde?auto=format&fit=crop&w=600&q=60') center/cover">
+          <div style="position:absolute;inset:0;background:rgba(36,53,42,.72)"></div>
+          <img src="logos/logo-mist-op-forest.svg" alt="" style="position:relative;mix-blend-mode:screen">
+        </div>
+        <p class="rule__label"><span class="rule__mark">✓</span>Op een foto: leg er een donkere groene laag overheen.</p>
+      </div>
+      <div class="rule rule--do">
+        <div class="rule__stage" style="background:#e1ecc8"><img src="logos/logo-primair-op-pistache.svg" alt=""></div>
+        <p class="rule__label"><span class="rule__mark">✓</span>Op lichte merkkleuren werkt het groene logo.</p>
+      </div>
+      <div class="rule rule--dont">
+        <div class="rule__stage" style="background:#ffffff"><img src="logos/logo-primair-op-wit.svg" alt="" style="transform:scaleX(1.45)"></div>
+        <p class="rule__label"><span class="rule__mark">✕</span>Niet uitrekken of samendrukken.</p>
+      </div>
+      <div class="rule rule--dont">
+        <div class="rule__stage" style="background:#ffffff"><img src="logos/logo-primair-op-wit.svg" alt="" style="transform:rotate(-14deg)"></div>
+        <p class="rule__label"><span class="rule__mark">✕</span>Niet draaien of schuin zetten.</p>
+      </div>
+      <div class="rule rule--dont">
+        <div class="rule__stage" style="background:#ffffff"><img src="logos/logo-primair-op-wit.svg" alt="" style="filter:hue-rotate(250deg) saturate(1.6)"></div>
+        <p class="rule__label"><span class="rule__mark">✕</span>Geen andere kleuren dan in dit brandbook.</p>
+      </div>
+      <div class="rule rule--dont">
+        <div class="rule__stage" style="background:#a0c49d"><img src="logos/logo-primair-op-wit.svg" alt="" style="filter:drop-shadow(1.5mm 1.5mm 1mm rgba(0,0,0,.45))"></div>
+        <p class="rule__label"><span class="rule__mark">✕</span>Geen schaduw, rand of te weinig contrast.</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 07 KLEURENPALET ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">07</span>
+      <h2 class="page__title">Kleuren<em>palet</em></h2>
+    </header>
+    <p style="max-width:190mm; margin-bottom:6mm">Vier zachte groentinten vormen de basis. Groen staat voor natuur, verzorging en rust: precies het gevoel dat een behandeling in de salon moet geven. De lichte tinten maken de huisstijl fris en luchtig, zodat de nagels en foto's de aandacht krijgen.</p>
+    <div class="grid grid--4 grid--tight">
+      <div class="swatch">
+        <div class="swatch__color" style="background:#a0c49d">Salie</div>
+        <div class="swatch__info">
+          <dl class="swatch__codes"><dt>HEX</dt><dd>#A0C49D</dd><dt>RGB</dt><dd>160 · 196 · 157</dd><dt>CMYK</dt><dd>18 · 0 · 20 · 23</dd></dl>
+          Accenten: lijnen, ringen, kleine details en iconen op donker. Niet voor tekst op licht.
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background:#c4d7b2">Lichte salie</div>
+        <div class="swatch__info">
+          <dl class="swatch__codes"><dt>HEX</dt><dd>#C4D7B2</dd><dt>RGB</dt><dd>196 · 215 · 178</dd><dt>CMYK</dt><dd>9 · 0 · 17 · 16</dd></dl>
+          Zachte vlakken, decoratieve vormen en succesmeldingen op donker.
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background:#e1ecc8">Pistache</div>
+        <div class="swatch__info">
+          <dl class="swatch__codes"><dt>HEX</dt><dd>#E1ECC8</dd><dt>RGB</dt><dd>225 · 236 · 200</dd><dt>CMYK</dt><dd>5 · 0 · 15 · 7</dd></dl>
+          Tweede achtergrondkleur om secties af te wisselen, footer en kaarten.
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__color" style="background:#f7ffe5">Mist</div>
+        <div class="swatch__info">
+          <dl class="swatch__codes"><dt>HEX</dt><dd>#F7FFE5</dd><dt>RGB</dt><dd>247 · 255 · 229</dd><dt>CMYK</dt><dd>3 · 0 · 10 · 0</dd></dl>
+          Hoofdachtergrond van de website en lichte tekst op donkere vlakken.
+        </div>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:4mm">CMYK-waarden zijn omgerekend vanaf RGB en zijn een benadering. Laat bij belangrijk drukwerk een proefdruk maken.</p>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 08 ONDERSTEUNENDE KLEUREN ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">08</span>
+      <h2 class="page__title">Ondersteunende <em>kleuren</em></h2>
+    </header>
+    <p style="max-width:200mm; margin-bottom:5mm">De basiskleuren zijn te licht voor leesbare tekst en knoppen. Daarom zijn er donkerdere tinten van hetzelfde groen afgeleid. Zo blijft alles in één kleurfamilie en is tekst toch goed leesbaar.</p>
+    <div class="grid grid--4 grid--tight">
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#4a7a4c;color:#fff">Saliegroen</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#4A7A4C</dd><dt>RGB</dt><dd>74 · 122 · 76</dd><dt>CMYK</dt><dd>39 · 0 · 38 · 52</dd></dl>Hoofdkleur voor knoppen, links, prijzen en actieve tabbladen.</div>
+      </div>
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#355c38;color:#fff">Diep saliegroen</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#355C38</dd><dt>RGB</dt><dd>53 · 92 · 56</dd><dt>CMYK</dt><dd>42 · 0 · 39 · 64</dd></dl>Knoppen als je eroverheen beweegt (hover).</div>
+      </div>
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#24352a;color:#f7ffe5">Bosgroen</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#24352A</dd><dt>RGB</dt><dd>36 · 53 · 42</dd><dt>CMYK</dt><dd>32 · 0 · 21 · 79</dd></dl>Tekstkleur en donkere vlakken. Zachter dan zwart.</div>
+      </div>
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#2e6a22;color:#fff">Logogroen</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#2E6A22</dd><dt>RGB</dt><dd>46 · 106 · 34</dd><dt>CMYK</dt><dd>57 · 0 · 68 · 58</dd></dl>De groene kleur van het logo zelf.</div>
+      </div>
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#52604f;color:#fff">Mos</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#52604F</dd><dt>RGB</dt><dd>82 · 96 · 79</dd></dl>Rustige tekst: omschrijvingen en kleine toelichtingen.</div>
+      </div>
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#d3e2bf">Varenlijn</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#D3E2BF</dd><dt>RGB</dt><dd>211 · 226 · 191</dd></dl>Dunne randen en scheidingslijnen.</div>
+      </div>
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#ffffff">Wit</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#FFFFFF</dd><dt>RGB</dt><dd>255 · 255 · 255</dd></dl>Navigatiebalk, kaarten en tekst op saliegroen.</div>
+      </div>
+      <div class="swatch swatch--small">
+        <div class="swatch__color" style="background:#128c7e;color:#fff">WhatsApp</div>
+        <div class="swatch__info"><dl class="swatch__codes"><dt>HEX</dt><dd>#128C7E</dd><dt>RGB</dt><dd>18 · 140 · 126</dd></dl>Alleen voor WhatsApp-knoppen, zodat klanten ze herkennen.</div>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 09 KLEURCOMBINATIES ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">09</span>
+      <h2 class="page__title">Kleur<em>combinaties</em></h2>
+    </header>
+    <h4>Verhouding</h4>
+    <div class="ratio" style="margin-bottom:6mm">
+      <div style="flex:55;background:#f7ffe5">Mist &amp; wit · 55%</div>
+      <div style="flex:22;background:#e1ecc8">Pistache · 22%</div>
+      <div style="flex:10;background:#c4d7b2">Salie · 10%</div>
+      <div style="flex:9;background:#24352a;color:#f7ffe5">Bosgroen · 9%</div>
+      <div style="flex:4;background:#4a7a4c;color:#fff">4%</div>
+    </div>
+    <h4>Tekst op achtergrond</h4>
+    <div class="grid grid--5 grid--tight">
+      <div class="combo"><div class="combo__sample" style="background:#f7ffe5;color:#24352a"><b>Bosgroen op mist</b><span>Lopende tekst</span></div><div class="combo__info">12,6 : 1<span class="badge badge--pass">AA</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#e1ecc8;color:#24352a"><b>Bosgroen op pistache</b><span>Footer, kaarten</span></div><div class="combo__info">10,5 : 1<span class="badge badge--pass">AA</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#24352a;color:#f7ffe5"><b>Mist op bosgroen</b><span>Donkere secties</span></div><div class="combo__info">12,6 : 1<span class="badge badge--pass">AA</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#4a7a4c;color:#ffffff"><b>Wit op saliegroen</b><span>Knoppen</span></div><div class="combo__info">5,0 : 1<span class="badge badge--pass">AA</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#f7ffe5;color:#4a7a4c"><b>Saliegroen op mist</b><span>Links, prijzen</span></div><div class="combo__info">4,9 : 1<span class="badge badge--pass">AA</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#f7ffe5;color:#52604f"><b>Mos op mist</b><span>Toelichtingen</span></div><div class="combo__info">6,5 : 1<span class="badge badge--pass">AA</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#24352a;color:#a0c49d"><b>Salie op bosgroen</b><span>Accenten op donker</span></div><div class="combo__info">6,7 : 1<span class="badge badge--pass">AA</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#e1ecc8;color:#4a7a4c"><b>Saliegroen op pistache</b><span>Alleen grote tekst</span></div><div class="combo__info">4,1 : 1<span class="badge badge--large">Groot</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#a0c49d;color:#4a7a4c"><b>Saliegroen op salie</b><span>Niet gebruiken</span></div><div class="combo__info">2,6 : 1<span class="badge badge--fail">Nee</span></div></div>
+      <div class="combo"><div class="combo__sample" style="background:#a0c49d;color:#ffffff"><b>Wit op salie</b><span>Niet gebruiken</span></div><div class="combo__info">1,9 : 1<span class="badge badge--fail">Nee</span></div></div>
+    </div>
+    <p class="small muted" style="margin-top:3.5mm">AA = goed leesbaar voor gewone tekst (minimaal 4,5 : 1, WCAG). Groot = alleen voor tekst vanaf 24 px, of 19 px vet. Nee = te weinig contrast voor tekst.</p>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 10 LETTERTYPES ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">10</span>
+      <h2 class="page__title">Letter<em>types</em></h2>
+    </header>
+    <div class="grid grid--3 grid--tight">
+      <div class="font-card">
+        <div>
+          <h4>Koppen</h4>
+          <p class="font-card__specimen" style="font-family:var(--font-heading)">Playfair <em style="color:var(--sage-deep)">Display</em></p>
+          <p class="font-card__chars" style="font-family:var(--font-heading)">Aa Bb Cc Dd Ee Ff Gg 0123456789 € &amp;</p>
+        </div>
+        <dl>
+          <dt>Wat</dt><dd>Een elegante letter met schreven en een sierlijke cursief. Gratis via Google Fonts.</dd>
+          <dt>Waarom</dt><dd>Voelt verfijnd en vrouwelijk, past bij het handschrift in het logo, maar blijft goed leesbaar.</dd>
+          <dt>Wanneer</dt><dd>Titels, koppen, namen van behandelingen, prijzen en citaten. Cursief voor het accentwoord in een titel.</dd>
+          <dt>Gewicht</dt><dd>Regular 400, Medium 500, Italic</dd>
+        </dl>
+      </div>
+      <div class="font-card">
+        <div>
+          <h4>Lopende tekst</h4>
+          <p class="font-card__specimen" style="font-family:var(--font-body); font-weight:500">Inter</p>
+          <p class="font-card__chars" style="font-family:var(--font-body)">Aa Bb Cc Dd Ee Ff Gg 0123456789 € &amp;</p>
+        </div>
+        <dl>
+          <dt>Wat</dt><dd>Een moderne, neutrale schreefloze letter, speciaal gemaakt voor schermen. Gratis via Google Fonts.</dd>
+          <dt>Waarom</dt><dd>Heel goed leesbaar op telefoon en in kleine maten. Rustig naast de sierlijke koppen.</dd>
+          <dt>Wanneer</dt><dd>Alle lopende tekst, knoppen, menu, formulieren, kleine labels en toelichtingen.</dd>
+          <dt>Gewicht</dt><dd>Light 300, Regular 400, Medium 500, Semibold 600</dd>
+        </dl>
+      </div>
+      <div class="font-card">
+        <div>
+          <h4>Accent</h4>
+          <p class="font-card__specimen" style="font-family:var(--font-script); font-size:52pt; line-height:.8">Italianno</p>
+          <p class="font-card__chars" style="font-family:var(--font-script); font-size:16pt; line-height:1.1">Aa Bb Cc Dd Ee Ff Gg 0123456789</p>
+        </div>
+        <dl>
+          <dt>Wat</dt><dd>Een sierlijk handschrift. Gratis via Google Fonts.</dd>
+          <dt>Waarom</dt><dd>Sluit aan bij "Miss" in het logo en geeft een persoonlijke, handgeschreven toets.</dd>
+          <dt>Wanneer</dt><dd>Spaarzaam: één of twee woorden als versiering, zoals een handtekening of "bedankt". Nooit voor hele zinnen of kleine tekst.</dd>
+        </dl>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:3.5mm">Niet beschikbaar (bijvoorbeeld in Word)? Gebruik dan Georgia in plaats van Playfair Display en Arial of Segoe UI in plaats van Inter.</p>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 11 TYPOGRAFISCHE OPBOUW ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">11</span>
+      <h2 class="page__title">Typografische <em>opbouw</em></h2>
+    </header>
+    <div class="type-scale">
+      <div class="type-row"><span class="type-row__name">Label</span><span class="eyebrow-sample">Onze diensten</span><span class="type-row__spec">Inter Medium · 13 px · hoofdletters · ruim gespatieerd · saliegroen</span></div>
+      <div class="type-row"><span class="type-row__name">Titel H1</span><span style="font-family:var(--font-heading);font-size:34pt;line-height:1.05">Jouw nagels, <em style="color:var(--sage-deep)">ons kunstwerk</em></span><span class="type-row__spec">Playfair Display 500 · 48–72 px · accentwoord cursief in saliegroen</span></div>
+      <div class="type-row"><span class="type-row__name">Kop H2</span><span style="font-family:var(--font-heading);font-size:22pt;line-height:1.1">Eerlijke prijzen, <em style="color:var(--sage-deep)">topresultaat</em></span><span class="type-row__spec">Playfair Display 500 · 32–48 px</span></div>
+      <div class="type-row"><span class="type-row__name">Kop H3</span><span style="font-family:var(--font-heading);font-size:14pt">Luxe pedicure</span><span class="type-row__spec">Playfair Display 500 · 18–22 px</span></div>
+      <div class="type-row"><span class="type-row__name">Tekst</span><span style="font-size:10.5pt">Bij Miss Nails &amp; Spa is een behandeling meer dan mooie nagels. Het is een moment voor jezelf.</span><span class="type-row__spec">Inter Regular · 16 px · regelafstand 1,65 · bosgroen</span></div>
+      <div class="type-row"><span class="type-row__name">Klein</span><span style="font-size:8.5pt;color:var(--moss)">Met gellak kleur € 50,00</span><span class="type-row__spec">Inter Regular · 13–15 px · mos</span></div>
+      <div class="type-row"><span class="type-row__name">Prijs</span><span style="font-family:var(--font-heading);font-size:16pt;color:var(--sage-deep)">€ 40,00</span><span class="type-row__spec">Playfair Display · 22 px · saliegroen · altijd met komma en twee decimalen</span></div>
+      <div class="type-row"><span class="type-row__name">Knop</span><span><span class="btn btn--primary">Afspraak maken</span></span><span class="type-row__spec">Inter Medium · 15 px · wit op saliegroen · volledig afgerond</span></div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 12 TONE OF VOICE ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">12</span>
+      <h2 class="page__title">Tone of <em>voice</em></h2>
+    </header>
+    <div class="grid grid--2">
+      <div>
+        <p class="lead" style="font-size:12.5pt; margin-bottom:5mm">We schrijven zoals we praten in de salon: warm, duidelijk en zonder moeilijke woorden.</p>
+        <h4>Richtlijnen</h4>
+        <ul class="list">
+          <li><strong>Persoonlijk.</strong> Spreek de klant direct aan. Kies per kanaal één aanspreekvorm en houd die vast: op de website en social media "je", in formele brieven "u".</li>
+          <li><strong>Kort en helder.</strong> Korte zinnen, één boodschap per alinea.</li>
+          <li><strong>Positief.</strong> Vertel wat wél kan, in plaats van wat niet mag.</li>
+          <li><strong>Eerlijk.</strong> Geen overdreven beloftes. Prijzen altijd duidelijk, met "vanaf" als de prijs kan variëren.</li>
+          <li><strong>Nederlands.</strong> Vaktermen zoals BIAB, gellak en French mogen, maar leg ze uit als dat nodig is.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Zo klinken we</h4>
+        <p class="say">"Even tijd voor jezelf? Boek je afspraak eenvoudig via WhatsApp."</p>
+        <p class="say">"Op nagels geven we een week garantie. Is er iets? Laat het ons weten."</p>
+        <h4 style="margin-top:6mm">Zo klinken we niet</h4>
+        <p class="say say--not">"Reserveringen dienen uiterlijk 24 uur van tevoren te geschieden."</p>
+        <p class="say say--not">"DE BESTE NAGELS VAN NEDERLAND!!! 🔥🔥"</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 13 BEELDTAAL ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">13</span>
+      <h2 class="page__title">Beeld<em>taal</em></h2>
+    </header>
+    <div class="grid grid--2-1">
+      <div class="photos">
+        <img src="https://images.unsplash.com/photo-1604654894611-6973b376cbde?auto=format&fit=crop&w=700&h=900&q=70" alt="">
+        <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=600&h=450&q=70" alt="">
+        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&h=450&q=70" alt="">
+        <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=600&h=450&q=70" alt="">
+        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&h=450&q=70" alt="">
+      </div>
+      <div>
+        <h4>Kenmerken</h4>
+        <ul class="list">
+          <li><strong>Handen en nagels centraal.</strong> Dichtbij, scherp en goed verzorgd.</li>
+          <li><strong>Natuurlijk licht.</strong> Zacht daglicht, geen harde flits.</li>
+          <li><strong>Rustige achtergrond.</strong> Lichte, natuurlijke materialen: linnen, hout, planten, bloemen.</li>
+          <li><strong>Warme, zachte kleuren</strong> die passen bij het groene palet.</li>
+          <li><strong>Echt werk.</strong> Gebruik zo veel mogelijk foto's van eigen behandelingen in de salon.</li>
+        </ul>
+        <h4 style="margin-top:6mm">Vermijden</h4>
+        <ul class="list">
+          <li>Drukke achtergronden en rommel in beeld</li>
+          <li>Zware filters en onnatuurlijke kleuren</li>
+          <li>Tekst over een onrustige foto zonder donkere laag</li>
+        </ul>
+        <p class="small muted" style="margin-top:5mm">De foto's hier zijn voorbeeldbeelden (Unsplash) en tonen de gewenste sfeer.</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 14 VORMEN & ELEMENTEN ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">14</span>
+      <h2 class="page__title">Vormen &amp; <em>elementen</em></h2>
+    </header>
+    <div class="grid grid--2">
+      <div>
+        <h4>Knoppen</h4>
+        <div class="element-row">
+          <span class="btn btn--primary">Afspraak maken</span>
+          <span class="btn btn--outline">Onze diensten</span>
+          <span class="btn btn--light" style="outline:0.3mm solid var(--fern-line)">Boek je afspraak</span>
+          <span class="btn btn--whatsapp">Boek via WhatsApp</span>
+        </div>
+        <p class="small muted" style="margin-bottom:6mm">Eén hoofdknop per blok (saliegroen). Andere acties als omlijnde knop. Op donkere vlakken de lichte knop.</p>
+        <h4>Afronding</h4>
+        <div class="radius-demo" style="margin-bottom:6mm">
+          <div style="border-radius:1.6mm">Klein · 6 px</div>
+          <div style="border-radius:3.7mm">Middel · 14 px</div>
+          <div style="border-radius:6.3mm">Groot · 24 px</div>
+          <div style="border-radius:20mm 20mm 6.3mm 6.3mm">Boog</div>
+        </div>
+        <p class="small muted">De boogvorm (rond van boven) komt terug in foto's van het team en de reviews en verwijst naar de boog in het logo.</p>
+      </div>
+      <div>
+        <h4>Decoratieve vormen</h4>
+        <div class="shapes" style="margin-bottom:3mm">
+          <span style="width:46mm;height:46mm;left:-8mm;top:-10mm;background:radial-gradient(circle at 35% 35%,#c4d7b2,transparent 70%)"></span>
+          <span style="width:26mm;height:26mm;right:14mm;top:6mm;border:0.5mm solid #a0c49d"></span>
+          <span style="width:4mm;height:4mm;right:50mm;bottom:8mm;background:rgba(74,122,76,.3)"></span>
+          <span style="width:38mm;height:38mm;right:-10mm;bottom:-16mm;background:radial-gradient(circle at 35% 35%,#c4d7b2,transparent 70%)"></span>
+        </div>
+        <p class="small muted" style="margin-bottom:6mm">Zachte cirkels, dunne ringen en kleine stippen in salie, licht op de achtergrond. Ze geven rust en beweging, maar staan nooit over tekst.</p>
+        <h4>Iconen</h4>
+        <p class="small muted">Lijniconen uit de set Lucide (gratis), dunne lijn van 1,5–2 px, in saliegroen. Geen emoji als icoon. Merkiconen (Instagram, Facebook, WhatsApp) alleen in hun eigen vorm.</p>
+        <h4 style="margin-top:5mm">Golven</h4>
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="width:100%;height:12mm;display:block"><path fill="#24352a" d="M0 80h1440V50c-120-30-240-50-360-30S840 80 720 60 480 0 360 10 120 60 0 40z"/></svg>
+        <p class="small muted" style="margin-top:2mm">Een zachte golflijn als overgang tussen lichte en donkere secties.</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== 15 GEGEVENS & VERSIES ===================== -->
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">15</span>
+      <h2 class="page__title">Gegevens &amp; <em>versies</em></h2>
+    </header>
+    <div class="grid grid--1-2">
+      <div class="card card--alt">
+        <h4>Contact</h4>
+        <p><strong>Miss Nails &amp; Spa</strong><br>Winkelcentrum Woensel 35a<br>5625 AC Eindhoven</p>
+        <p>06 43 83 45 35 (ook WhatsApp)<br>Missnails.018@gmail.com</p>
+        <p>Instagram: @missnailswoensel35a</p>
+        <h4 style="margin-top:5mm">Schrijfwijze naam</h4>
+        <p class="small">Altijd <strong>Miss Nails &amp; Spa</strong>, met hoofdletters en het &amp;-teken. Niet: MissNails, Miss nails, Miss Nails and Spa.</p>
+      </div>
+      <div>
+        <h4>Versieoverzicht</h4>
+        <table>
+          <thead><tr><th style="width:20mm">Versie</th><th style="width:34mm">Datum</th><th>Wijziging</th></tr></thead>
+          <tbody>
+            <tr><td>1.0</td><td>december 2026</td><td>Eerste versie: merk, logo, kleuren, lettertypes, tone of voice, beeldtaal en elementen.</td></tr>
+            <tr><td>&nbsp;</td><td></td><td></td></tr>
+            <tr><td>&nbsp;</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <h4 style="margin-top:6mm">Later toe te voegen</h4>
+        <ul class="list small">
+          <li>Vereenvoudigd beeldmerk (favicon, profielfoto)</li>
+          <li>Sjablonen voor Instagram-posts en stories</li>
+          <li>Cadeaubon, visitekaartje en afsprakenkaartje</li>
+          <li>Prijslijst-layout voor in de salon</li>
+        </ul>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+
+  <!-- ===================== SJABLOON VOOR EEN NIEUWE PAGINA =====================
+       Haal de <!- - en - -> weg rondom de pagina hieronder, pas nummer en titel aan,
+       en zet hem op de juiste plek (vóór "Gegevens & versies").
+
+  <section class="page">
+    <header class="page__head">
+      <span class="page__num">16</span>
+      <h2 class="page__title">Nieuwe <em>pagina</em></h2>
+    </header>
+    <div class="grid grid--2">
+      <div>
+        <h4>Onderwerp</h4>
+        <p>Tekst…</p>
+      </div>
+      <div class="card">
+        <p>Voorbeeld of afbeelding…</p>
+      </div>
+    </div>
+    <footer class="page__foot"><span>Miss Nails &amp; Spa · Brandbook</span></footer>
+  </section>
+  -->
+
+</body>
+</html>

@@ -1,0 +1,978 @@
+/* =========================================================
+   Miss Nails & Spa — Brandbook (opmaak)
+   Formaat: A4 liggend. Elke <section class="page"> is één pagina.
+   Kleuren en lettertypes hieronder zijn dezelfde als op de website.
+   ========================================================= */
+
+:root {
+  /* Basispalet */
+  --sage: #a0c49d;
+  --sage-light: #c4d7b2;
+  --pistachio: #e1ecc8;
+  --mist: #f7ffe5;
+
+  /* Afgeleide kleuren */
+  --sage-deep: #4a7a4c;
+  --sage-deeper: #355c38;
+  --forest: #24352a;
+  --moss: #52604f;
+  --fern-line: #d3e2bf;
+  --white: #ffffff;
+  --logo-green: #2e6a22;
+
+  /* Functionele kleuren */
+  --whatsapp: #128c7e;
+  --error: #b3261e;
+  --pass: #2e6a22;
+  --fail: #b3261e;
+
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-script: "Italianno", cursive;
+
+  --page-w: 297mm;
+  --page-h: 210mm;
+  --pad-x: 18mm;
+  --pad-y: 15mm;
+  --radius: 4mm;
+}
+
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 9.5pt;
+  line-height: 1.55;
+  color: var(--forest);
+  background: #d9dcd3;
+  counter-reset: page;
+}
+
+/* ---------- Pagina ---------- */
+.page {
+  position: relative;
+  width: var(--page-w);
+  height: var(--page-h);
+  padding: var(--pad-y) var(--pad-x) calc(var(--pad-y) + 6mm);
+  margin: 10mm auto;
+  overflow: hidden;
+  background: var(--mist);
+  box-shadow: 0 2mm 8mm rgba(36, 53, 42, 0.18);
+  page-break-after: always;
+  break-after: page;
+  counter-increment: page;
+}
+
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+@media print {
+  body {
+    background: none;
+  }
+
+  .page {
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+/* Kop en voet van een gewone pagina */
+.page__head {
+  display: flex;
+  align-items: baseline;
+  gap: 5mm;
+  margin-bottom: 9mm;
+}
+
+.page__num {
+  font-family: var(--font-heading);
+  font-size: 11pt;
+  color: var(--sage-deep);
+}
+
+.page__title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 26pt;
+  line-height: 1.1;
+}
+
+.page__title em {
+  color: var(--sage-deep);
+}
+
+.page__foot {
+  position: absolute;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  bottom: 9mm;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 3mm;
+  border-top: 0.3mm solid var(--fern-line);
+  font-size: 7.5pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.page__foot::after {
+  content: counter(page, decimal-leading-zero);
+}
+
+/* ---------- Tekst ---------- */
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 14pt;
+  line-height: 1.2;
+  margin-bottom: 2mm;
+}
+
+h4 {
+  font-size: 8pt;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+  margin-bottom: 1.5mm;
+}
+
+p + p {
+  margin-top: 2.5mm;
+}
+
+.lead {
+  font-family: var(--font-heading);
+  font-size: 14pt;
+  line-height: 1.45;
+  max-width: 150mm;
+}
+
+.muted {
+  color: var(--moss);
+}
+
+.small {
+  font-size: 8pt;
+}
+
+ul.list {
+  list-style: none;
+}
+
+ul.list li {
+  position: relative;
+  padding-left: 5mm;
+  margin-bottom: 1.5mm;
+}
+
+ul.list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2mm;
+  width: 2mm;
+  height: 2mm;
+  border-radius: 50%;
+  background: var(--sage);
+}
+
+/* ---------- Rasters ---------- */
+.grid {
+  display: grid;
+  gap: 7mm;
+}
+
+.grid--2 { grid-template-columns: repeat(2, 1fr); }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
+.grid--4 { grid-template-columns: repeat(4, 1fr); }
+.grid--5 { grid-template-columns: repeat(5, 1fr); }
+.grid--2-1 { grid-template-columns: 2fr 1fr; }
+.grid--1-2 { grid-template-columns: 1fr 2fr; }
+.grid--tight { gap: 4mm; }
+
+.card {
+  padding: 6mm;
+  background: var(--white);
+  border-radius: var(--radius);
+}
+
+.card--alt {
+  background: var(--pistachio);
+}
+
+/* ---------- Omslag ---------- */
+.page--cover {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  padding: 0;
+  background: var(--forest);
+  color: var(--mist);
+}
+
+.cover__brand {
+  display: grid;
+  place-items: center;
+  background: var(--forest);
+}
+
+.cover__brand img {
+  width: 105mm;
+}
+
+.cover__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22mm 20mm;
+  background: var(--sage-deep);
+}
+
+.cover__label {
+  font-size: 8pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.cover__title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 54pt;
+  line-height: 1;
+}
+
+.cover__title em {
+  display: block;
+  font-family: var(--font-script);
+  font-style: normal;
+  font-size: 44pt;
+  color: var(--pistachio);
+}
+
+.cover__meta {
+  font-size: 9pt;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+/* ---------- Hoofdstukpagina (donker) ---------- */
+.page--dark {
+  background: var(--forest);
+  color: var(--mist);
+}
+
+.page--dark .page__num,
+.page--dark .page__title em,
+.page--dark h4 {
+  color: var(--sage);
+}
+
+.page--dark .page__foot {
+  border-color: rgba(247, 255, 229, 0.2);
+  color: var(--sage-light);
+}
+
+.page--dark .muted {
+  color: var(--sage-light);
+}
+
+/* ---------- Inhoud ---------- */
+.toc {
+  list-style: none;
+  columns: 2;
+  column-gap: 16mm;
+}
+
+.toc li {
+  display: flex;
+  align-items: baseline;
+  gap: 3mm;
+  padding: 2.4mm 0;
+  border-bottom: 0.3mm solid var(--fern-line);
+  break-inside: avoid;
+  font-size: 11pt;
+}
+
+.toc span:first-child {
+  width: 9mm;
+  font-family: var(--font-heading);
+  color: var(--sage-deep);
+}
+
+.toc span:last-child {
+  margin-left: auto;
+  font-size: 8.5pt;
+  color: var(--moss);
+}
+
+/* ---------- Kernwaarden ---------- */
+.value {
+  padding: 6mm;
+  border-top: 0.8mm solid var(--sage-deep);
+  background: var(--white);
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.value__icon {
+  font-family: var(--font-heading);
+  font-size: 20pt;
+  color: var(--sage);
+  line-height: 1;
+  margin-bottom: 3mm;
+}
+
+/* ---------- Logo ---------- */
+.logo-stage {
+  display: grid;
+  place-items: center;
+  height: 118mm;
+  background: var(--white);
+  border-radius: var(--radius);
+}
+
+.logo-stage img {
+  width: 120mm;
+}
+
+/* Vrije ruimte rondom het logo */
+.clearspace {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 62mm;
+  background: var(--white);
+  border-radius: var(--radius);
+}
+
+.clearspace__box {
+  position: relative;
+  padding: 9mm;
+  outline: 0.3mm dashed var(--sage-deep);
+  background: repeating-linear-gradient(45deg, rgba(160, 196, 157, 0.18) 0 1.2mm, transparent 1.2mm 3mm);
+}
+
+.clearspace__box img {
+  display: block;
+  width: 58mm;
+  background: var(--white);
+}
+
+.clearspace__x {
+  position: absolute;
+  top: 1.5mm;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 8pt;
+  color: var(--sage-deep);
+}
+
+.min-sizes {
+  display: flex;
+  align-items: flex-end;
+  gap: 10mm;
+  height: 30mm;
+}
+
+.min-sizes figure {
+  text-align: center;
+  font-size: 7.5pt;
+  color: var(--moss);
+}
+
+.min-sizes img {
+  display: block;
+  margin-bottom: 2mm;
+}
+
+/* Logo-varianten */
+.variant {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--white);
+  border: 0.3mm solid var(--fern-line);
+}
+
+.variant__stage {
+  display: grid;
+  place-items: center;
+  height: 48mm;
+}
+
+.variant__stage img {
+  width: 50mm;
+}
+
+.variant__info {
+  padding: 3mm 4mm 3.5mm;
+  font-size: 7.5pt;
+  line-height: 1.45;
+}
+
+.variant__info strong {
+  display: block;
+  font-size: 8.5pt;
+}
+
+/* Wel en niet doen */
+.rule {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.rule__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 52mm;
+  overflow: hidden;
+}
+
+.rule__stage img {
+  width: 50mm;
+}
+
+.rule__label {
+  display: flex;
+  gap: 2mm;
+  align-items: flex-start;
+  padding: 3mm 4mm;
+  font-size: 7.5pt;
+  line-height: 1.45;
+}
+
+.rule__mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 4.5mm;
+  height: 4.5mm;
+  border-radius: 50%;
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.rule--do .rule__mark { background: var(--pass); }
+.rule--dont .rule__mark { background: var(--fail); }
+
+/* ---------- Kleuren ---------- */
+.swatch {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--white);
+  border: 0.3mm solid var(--fern-line);
+}
+
+.swatch__color {
+  display: flex;
+  align-items: flex-end;
+  height: 46mm;
+  padding: 4mm;
+  font-family: var(--font-heading);
+  font-size: 13pt;
+}
+
+.swatch--small .swatch__color {
+  height: 24mm;
+  font-size: 10.5pt;
+}
+
+.swatch__info {
+  padding: 3.5mm 4mm 4mm;
+  font-size: 7.5pt;
+  line-height: 1.5;
+}
+
+.swatch__codes {
+  display: grid;
+  grid-template-columns: 9mm 1fr;
+  margin-bottom: 2mm;
+  font-variant-numeric: tabular-nums;
+}
+
+.swatch__codes dt {
+  font-weight: 600;
+  color: var(--moss);
+}
+
+/* Kleurverhouding */
+.ratio {
+  display: flex;
+  height: 22mm;
+  overflow: hidden;
+  border-radius: var(--radius);
+  border: 0.3mm solid var(--fern-line);
+}
+
+.ratio div {
+  display: flex;
+  align-items: flex-end;
+  padding: 2.5mm 3mm;
+  font-size: 7.5pt;
+  font-weight: 600;
+}
+
+/* Combinaties */
+.combo {
+  overflow: hidden;
+  border-radius: var(--radius);
+  border: 0.3mm solid var(--fern-line);
+  background: var(--white);
+}
+
+.combo__sample {
+  height: 26mm;
+  padding: 3.5mm 4mm;
+}
+
+.combo__sample b {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 15pt;
+  line-height: 1.15;
+}
+
+.combo__sample span {
+  font-size: 8pt;
+}
+
+.combo__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.2mm 4mm;
+  font-size: 7pt;
+}
+
+.badge {
+  padding: 0.6mm 2mm;
+  border-radius: 10mm;
+  font-size: 6.5pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--white);
+}
+
+.badge--pass { background: var(--pass); }
+.badge--large { background: #8a6d1c; }
+.badge--fail { background: var(--fail); }
+
+/* ---------- Typografie ---------- */
+.font-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 128mm;
+  padding: 7mm;
+  background: var(--white);
+  border-radius: var(--radius);
+}
+
+.font-card__specimen {
+  font-size: 44pt;
+  line-height: 1;
+  margin: 2mm 0 5mm;
+  color: var(--forest);
+}
+
+.font-card__chars {
+  font-size: 10pt;
+  line-height: 1.4;
+  color: var(--moss);
+  margin-bottom: 4mm;
+  word-break: break-all;
+}
+
+.font-card dl {
+  display: grid;
+  align-content: start;
+  grid-template-columns: 17mm 1fr;
+  gap: 1.5mm 2mm;
+  font-size: 8.5pt;
+  line-height: 1.5;
+}
+
+.font-card dt {
+  font-weight: 600;
+  color: var(--sage-deep);
+}
+
+.type-scale {
+  display: grid;
+  gap: 0;
+}
+
+.type-row {
+  display: grid;
+  grid-template-columns: 36mm 1fr 52mm;
+  align-items: baseline;
+  gap: 5mm;
+  padding: 2.6mm 0;
+  border-bottom: 0.3mm solid var(--fern-line);
+}
+
+.type-row__name {
+  font-size: 7.5pt;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+}
+
+.type-row__spec {
+  font-size: 7.5pt;
+  color: var(--moss);
+}
+
+.eyebrow-sample {
+  font-size: 8pt;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+}
+
+/* ---------- Tone of voice ---------- */
+.say {
+  padding: 4mm 5mm;
+  border-left: 0.8mm solid var(--pass);
+  background: var(--white);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 10.5pt;
+}
+
+.say--not {
+  border-left-color: var(--fail);
+  color: var(--moss);
+}
+
+.say + .say {
+  margin-top: 2.5mm;
+}
+
+/* ---------- Beeldtaal ---------- */
+.photos {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 3mm;
+  height: 118mm;
+}
+
+.photos img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.photos img:first-child {
+  grid-row: span 2;
+  border-radius: 60mm 60mm var(--radius) var(--radius);
+}
+
+/* ---------- Elementen ---------- */
+.btn {
+  display: inline-block;
+  padding: 2.6mm 6mm;
+  border-radius: 10mm;
+  font-size: 8.5pt;
+  font-weight: 500;
+}
+
+.btn--primary { background: var(--sage-deep); color: var(--white); }
+.btn--outline { border: 0.35mm solid var(--sage-deep); color: var(--sage-deep); }
+.btn--light { background: var(--mist); color: var(--forest); }
+.btn--whatsapp { background: var(--whatsapp); color: var(--white); }
+
+.element-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3mm;
+  align-items: center;
+  margin-bottom: 4mm;
+}
+
+.radius-demo {
+  display: flex;
+  gap: 4mm;
+}
+
+.radius-demo div {
+  display: grid;
+  place-items: end center;
+  width: 24mm;
+  height: 28mm;
+  padding-bottom: 2mm;
+  background: var(--sage-light);
+  font-size: 7pt;
+}
+
+.shapes {
+  position: relative;
+  height: 40mm;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.shapes span {
+  position: absolute;
+  border-radius: 50%;
+}
+
+/* ---------- Tabellen ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.5pt;
+}
+
+th,
+td {
+  padding: 2.4mm 3mm;
+  text-align: left;
+  border-bottom: 0.3mm solid var(--fern-line);
+  vertical-align: top;
+}
+
+th {
+  font-size: 7.5pt;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+}
+
+/* =========================================================
+   Webversie (website/brandbook/)
+   Op een breed scherm zie je de A4-pagina's; op tablet en
+   telefoon schuiven de onderdelen onder elkaar.
+   ========================================================= */
+
+.webbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  background: var(--forest);
+  color: var(--mist);
+  font-size: 14px;
+}
+
+.webbar a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.webbar__title {
+  font-family: var(--font-heading);
+  font-size: 16px;
+}
+
+.webbar__pdf {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--sage-deep);
+  color: var(--white) !important;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.webbar a:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 3px;
+}
+
+@media print {
+  .webbar {
+    display: none;
+  }
+}
+
+/* Tablet en kleiner: pagina's worden flexibel */
+@media screen and (max-width: 1180px) {
+  body {
+    font-size: 15px;
+  }
+
+  .page {
+    width: auto;
+    height: auto;
+    margin: 16px;
+    padding: 40px 28px 72px;
+    border-radius: 12px;
+  }
+
+  .page__foot {
+    bottom: 24px;
+    left: 28px;
+    right: 28px;
+  }
+
+  .grid--2,
+  .grid--2-1,
+  .grid--1-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid--4,
+  .grid--5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .page--cover,
+  .page.page--cover {
+    grid-template-columns: 1fr;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .cover__brand {
+    padding: 56px 24px;
+  }
+
+  .cover__brand img {
+    width: min(105mm, 80%);
+  }
+
+  .cover__text {
+    gap: 32px;
+    padding: 40px 28px;
+  }
+
+  .logo-stage {
+    height: auto;
+    padding: 48px 24px;
+  }
+
+  .logo-stage img {
+    width: min(120mm, 90%);
+  }
+
+  .photos {
+    height: 420px;
+  }
+
+  .font-card {
+    min-height: 0;
+  }
+
+  .type-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .lead {
+    max-width: none;
+  }
+
+  .page p[style*="max-width"] {
+    max-width: none !important;
+  }
+}
+
+/* Telefoon */
+@media screen and (max-width: 640px) {
+  .webbar__title {
+    display: none;
+  }
+
+  .page {
+    margin: 10px;
+    padding: 32px 18px 64px;
+  }
+
+  .page__foot {
+    left: 18px;
+    right: 18px;
+  }
+
+  .page__title {
+    font-size: 24pt;
+  }
+
+  .cover__title {
+    font-size: 40pt;
+  }
+
+  .cover__title em {
+    font-size: 34pt;
+  }
+
+  .grid--3,
+  .grid--4,
+  .grid--5 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid--3:has(.font-card),
+  .grid--4:has(.value) {
+    grid-template-columns: 1fr;
+  }
+
+  .toc {
+    columns: 1;
+  }
+
+  .ratio div {
+    font-size: 0;
+  }
+
+  .photos {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 220px 140px 140px;
+    height: auto;
+  }
+
+  .photos img:first-child {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .photos img:last-child {
+    display: none;
+  }
+
+  .variant__stage img,
+  .rule__stage img {
+    width: 80%;
+  }
+
+  .min-sizes {
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .radius-demo {
+    flex-wrap: wrap;
+  }
+}
