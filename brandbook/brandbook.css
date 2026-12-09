@@ -281,6 +281,46 @@ ul.list li::before {
   .social-shot img { width: 100%; height: auto; }
 }
 
+/* ---------- Thema-toevoegingen ---------- */
+.theme-intro {
+  max-width: 220mm;
+  margin-bottom: 6mm;
+}
+
+.theme-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm;
+}
+
+.theme-strip img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 3mm;
+}
+
+.theme-colors {
+  display: grid;
+  gap: 1.5mm;
+  font-size: 9pt;
+  color: var(--moss);
+}
+
+.theme-colors span {
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+}
+
+.theme-colors i {
+  width: 6mm;
+  height: 6mm;
+  border-radius: 50%;
+  border: 0.3mm solid var(--fern-line);
+}
+
 /* ---------- Omslag ---------- */
 .page--cover {
   display: grid;
