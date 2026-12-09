@@ -1,7 +1,7 @@
 /* ==========================================================================
    Miss Nails & Spa — script
    Libraries: Lucide (iconen), GSAP + ScrollTrigger (animaties),
-   Lenis (smooth scroll), Swiper (reviews), GLightbox (galerij), Leaflet (kaart)
+   Lenis (smooth scroll), Swiper (reviews), GLightbox (galerij)
    Elke library is optioneel: laadt een CDN niet, dan blijft de site werken.
    ========================================================================== */
 
@@ -10,12 +10,6 @@ const CONFIG = {
   whatsappNumber: "31643834535", // internationaal formaat, zonder + of spaties
   whatsappDefaultText: "Hoi Miss Nails & Spa! Ik wil graag een afspraak maken.",
   timeZone: "Europe/Amsterdam",
-  map: {
-    lat: 51.4699,
-    lng: 5.4745,
-    zoom: 16,
-    popup: "<strong>Miss Nails &amp; Spa</strong><br>Winkelcentrum Woensel 35a<br>5625 AC Eindhoven",
-  },
 };
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -39,7 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initOpeningHours();
   initAccordion();
   initBookingForm();
-  initMap();
   initWhatsAppLinks();
   initBackToTop();
   $("#year").textContent = new Date().getFullYear();
@@ -715,42 +708,6 @@ function initBookingForm() {
 
     window.open(whatsappUrl(lines.join("\n")), "_blank", "noopener");
   });
-}
-
-/* ---------- Kaart (Leaflet + OpenStreetMap) ---------- */
-function initMap() {
-  const container = $("#map");
-  if (!window.L || !container) return;
-
-  // Laad de kaart pas als hij bijna in beeld is
-  const observer = new IntersectionObserver(
-    (entries) => {
-      if (!entries[0].isIntersecting) return;
-      observer.disconnect();
-
-      const { lat, lng, zoom, popup } = CONFIG.map;
-      const map = window.L.map(container, { scrollWheelZoom: false }).setView([lat, lng], zoom);
-
-      window.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-      }).addTo(map);
-
-      const icon = window.L.divIcon({
-        className: "",
-        html: '<div class="map-marker"><span>M</span></div>',
-        iconSize: [44, 44],
-        iconAnchor: [22, 53],
-        popupAnchor: [0, -50],
-      });
-
-      window.L.marker([lat, lng], { icon, alt: "Miss Nails & Spa" }).addTo(map).bindPopup(popup);
-      setTimeout(() => map.invalidateSize(), 400);
-    },
-    { rootMargin: "300px" }
-  );
-
-  observer.observe(container);
 }
 
 /* ---------- Terug naar boven ---------- */

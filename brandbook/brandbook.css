@@ -219,6 +219,68 @@ ul.list li::before {
   background: var(--pistachio);
 }
 
+/* ---------- Visitekaartje ---------- */
+.bizcard img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1586 / 1000;
+  object-fit: cover;
+  border-radius: 2mm;
+  box-shadow: 0 1.5mm 5mm rgba(36, 53, 42, 0.18);
+}
+
+.bizcard figcaption {
+  margin-top: 3mm;
+  font-size: 9pt;
+  color: var(--moss);
+}
+
+/* ---------- Prijslijst-flyer ---------- */
+.flyer-layout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10mm;
+  align-items: start;
+}
+
+.flyer img {
+  display: block;
+  height: 150mm;
+  width: auto;
+  aspect-ratio: 1054 / 1492;
+  border-radius: 2mm;
+  box-shadow: 0 1.5mm 5mm rgba(36, 53, 42, 0.18);
+}
+
+@media screen and (max-width: 1180px) {
+  .flyer-layout { grid-template-columns: 1fr; }
+  .flyer img { height: auto; width: 100%; max-width: 520px; }
+}
+
+/* ---------- Social media ---------- */
+.social-shot img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 112mm;
+  margin-inline: auto;
+  aspect-ratio: 1740 / 904;
+  border-radius: 2mm;
+  box-shadow: 0 1.5mm 5mm rgba(36, 53, 42, 0.18);
+}
+
+.social-shot figcaption {
+  margin-top: 3mm;
+  font-size: 9pt;
+  color: var(--moss);
+  text-align: center;
+}
+
+@media screen and (max-width: 1180px) {
+  .social-shot img { width: 100%; height: auto; }
+}
+
 /* ---------- Omslag ---------- */
 .page--cover {
   display: grid;

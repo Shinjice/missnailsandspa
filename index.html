@@ -43,7 +43,6 @@
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
   <!-- Eigen stijl -->
   <link rel="stylesheet" href="styles.css">
@@ -114,9 +113,9 @@
           </div>
           <div class="hero__rating" data-hero>
             <div class="stars" aria-hidden="true">
-              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star" class="star--empty"></i>
             </div>
-            <p><strong>4,9 / 5</strong> uit 320+ Google reviews</p>
+            <p><strong>3,9 / 5</strong> uit 170+ Google reviews</p>
           </div>
         </div>
 
@@ -697,7 +696,13 @@
           </div>
 
           <div class="contact__map" data-reveal="right">
-            <div id="map" class="map" role="region" aria-label="Kaart met locatie van Miss Nails &amp; Spa"></div>
+            <div class="map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2485.443886457347!2d5.473119878067946!3d51.46836607180391!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c6d9326522af63%3A0x4f6f4ea4eacadf13!2sWinkelcentrum%20Woensel%2035A%2C%205625%20AC%20Eindhoven!5e0!3m2!1snl!2snl!4v1796816841454!5m2!1snl!2snl"
+                title="Google Maps: Miss Nails &amp; Spa, Winkelcentrum Woensel 35A, Eindhoven"
+                width="600" height="450" allowfullscreen loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
           </div>
         </div>
       </div>
@@ -855,7 +860,6 @@
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js" defer></script>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
 
   <!-- Eigen script -->
   <script src="script.js" defer></script>
