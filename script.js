@@ -29,6 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initCounters();
   initTabs();
   initGallery();
+  initBeforeAfter();
   initReviews();
   initOpeningHours();
   initAccordion();
@@ -340,7 +341,7 @@ function animateStaggers(gsap) {
 
 /* Foto's: een gordijn schuift open terwijl de foto van ingezoomd naar normaal gaat */
 function animateImageReveals(gsap) {
-  $$(".service-card__img, .team-card__img, .about__img, .why__img, .reviews__img, .faq__img").forEach((frame) => {
+  $$(".service-card__img, .about__img, .why__img, .reviews__img, .faq__img").forEach((frame) => {
     const img = $("img", frame);
 
     gsap
@@ -387,7 +388,7 @@ function animateParallax(gsap) {
   });
 
   // Foto's schuiven binnen hun kader (CSS-variabele --py, zie styles.css)
-  $$(".service-card__img, .team-card__img, .gallery__item, .reviews__img, .insta__item").forEach((frame) => {
+  $$(".service-card__img, .gallery__item, .reviews__img, .insta__item").forEach((frame) => {
     const img = $("img", frame);
     if (!img) return;
     gsap.fromTo(img, { "--py": "-7%" }, { "--py": "7%", ease: "none", scrollTrigger: whileVisible(frame) });
@@ -627,6 +628,88 @@ function initAccordion() {
       }
     });
   });
+}
+
+/* ---------- Voor & na: schuifregelaar ---------- */
+function initBeforeAfter() {
+  const frame = $(".ba__frame");
+  if (!frame) return;
+
+  const range = $(".ba__range", frame);
+  const before = $(".ba__img--before", frame);
+  const after = $(".ba__img--after", frame);
+  const caption = $(".ba__caption");
+  const tabs = $$(".ba__tab");
+
+  const setPos = (value) => {
+    frame.style.setProperty("--pos", `${value}%`);
+    range.value = value;
+    range.setAttribute("aria-valuetext", `${Math.round(value)}% voor-foto zichtbaar`);
+  };
+
+  range.addEventListener("input", () => setPos(Number(range.value)));
+  setPos(50);
+
+  // Andere behandeling kiezen: foto's kort uitfaden en wisselen
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      if (tab.getAttribute("aria-pressed") === "true") return;
+      tabs.forEach((t) => t.setAttribute("aria-pressed", String(t === tab)));
+
+      const data = tab.dataset;
+      frame.classList.add("is-switching");
+
+      setTimeout(() => {
+        before.src = data.before;
+        after.src = data.after;
+        before.alt = data.altBefore;
+        after.alt = data.altAfter;
+        caption.textContent = data.caption;
+        setPos(50);
+
+        const ready = [before, after].map((img) => (img.decode ? img.decode().catch(() => {}) : null));
+        Promise.all(ready).then(() => frame.classList.remove("is-switching"));
+      }, prefersReducedMotion ? 0 : 250);
+    });
+  });
+
+  // Hint: de schuifknop beweegt één keer heen en weer zodra de foto in beeld komt
+  if (prefersReducedMotion || !("IntersectionObserver" in window)) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (!entries[0].isIntersecting) return;
+      observer.disconnect();
+      nudgeSlider(range, setPos);
+    },
+    { threshold: 0.6 }
+  );
+  observer.observe(frame);
+}
+
+function nudgeSlider(range, setPos) {
+  const stops = [50, 30, 70, 50];
+  const duration = 1800;
+  const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
+  let start = null;
+  let cancelled = false;
+
+  // Stop de hint zodra de bezoeker zelf gaat schuiven
+  const cancel = () => (cancelled = true);
+  range.addEventListener("pointerdown", cancel, { once: true });
+  range.addEventListener("keydown", cancel, { once: true });
+
+  const step = (now) => {
+    if (cancelled) return;
+    start ??= now;
+    const progress = Math.min((now - start) / duration, 1);
+    const segment = Math.min(Math.floor(progress * 3), 2);
+    const local = ease(progress * 3 - segment);
+    setPos(stops[segment] + (stops[segment + 1] - stops[segment]) * local);
+    if (progress < 1) requestAnimationFrame(step);
+  };
+
+  setTimeout(() => requestAnimationFrame(step), 400);
 }
 
 /* ---------- WhatsApp ---------- */

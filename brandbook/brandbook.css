@@ -230,6 +230,10 @@ ul.list li::before {
   box-shadow: 0 1.5mm 5mm rgba(36, 53, 42, 0.18);
 }
 
+.bizcard--gift img {
+  aspect-ratio: 2 / 1;
+}
+
 .bizcard figcaption {
   margin-top: 3mm;
   font-size: 9pt;
@@ -240,22 +244,35 @@ ul.list li::before {
 .flyer-layout {
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: 10mm;
+  gap: 9mm;
   align-items: start;
+}
+
+.flyer-pair {
+  display: flex;
+  gap: 6mm;
 }
 
 .flyer img {
   display: block;
-  height: 150mm;
+  height: 128mm;
   width: auto;
   aspect-ratio: 1054 / 1492;
   border-radius: 2mm;
   box-shadow: 0 1.5mm 5mm rgba(36, 53, 42, 0.18);
 }
 
+.flyer figcaption {
+  margin-top: 3mm;
+  font-size: 9pt;
+  color: var(--moss);
+}
+
 @media screen and (max-width: 1180px) {
   .flyer-layout { grid-template-columns: 1fr; }
-  .flyer img { height: auto; width: 100%; max-width: 520px; }
+  .flyer-pair { flex-wrap: wrap; }
+  .flyer { flex: 1 1 240px; max-width: 360px; }
+  .flyer img { height: auto; width: 100%; }
 }
 
 /* ---------- Social media ---------- */
