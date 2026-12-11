@@ -298,6 +298,34 @@ ul.list li::before {
   .social-shot img { width: 100%; height: auto; }
 }
 
+/* ---------- Fotopagina (winkelbeeld, stoepbord): één foto per pagina ---------- */
+.photo-page {
+  text-align: center;
+}
+
+.photo-page img {
+  display: block;
+  /* Beide kanten 'auto' met een maximum: de foto houdt altijd zijn eigen verhouding */
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: var(--photo-h, 122mm);
+  margin-inline: auto;
+  border-radius: 2mm;
+  box-shadow: 0 1.5mm 5mm rgba(36, 53, 42, 0.18);
+}
+
+.photo-page figcaption {
+  margin-top: 3mm;
+  font-size: 9pt;
+  color: var(--moss);
+}
+
+/* Smaller scherm: de foto past binnen het venster en wordt nooit hoger dan het scherm */
+@media screen and (max-width: 1180px) {
+  .photo-page img { max-height: min(70vh, 520px); }
+}
+
 /* ---------- Thema-toevoegingen ---------- */
 .theme-intro {
   max-width: 220mm;
