@@ -3,54 +3,189 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Miss Nails &amp; Spa | Nagelstudio in Eindhoven</title>
-  <meta name="description" content="Miss Nails & Spa is dé nagelstudio in Winkelcentrum Woensel, Eindhoven, voor gellak, BIAB, acryl, nail art, manicure en pedicure. Boek eenvoudig via WhatsApp.">
+  <title>Nagelstudio Eindhoven Woensel | Miss Nails &amp; Spa</title>
+  <meta name="description" content="Nagelstudio in Winkelcentrum Woensel, Eindhoven. Gellak vanaf € 22, BIAB € 35, acrylnagels vanaf € 40, manicure en pedicure. Boek eenvoudig via WhatsApp.">
+  <link rel="canonical" href="https://missnailsandspa.nl/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#4A7A4C">
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+
+  <!-- Voorbeeld bij delen (WhatsApp, Facebook, Instagram) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Miss Nails &amp; Spa">
+  <meta property="og:title" content="Nagelstudio Eindhoven Woensel | Miss Nails &amp; Spa">
+  <meta property="og:description" content="Nagelstudio in Winkelcentrum Woensel, Eindhoven. Gellak vanaf € 22, BIAB € 35, acrylnagels vanaf € 40, manicure en pedicure. Boek eenvoudig via WhatsApp.">
+  <meta property="og:url" content="https://missnailsandspa.nl/">
+  <meta property="og:image" content="https://missnailsandspa.nl/images/deel-afbeelding.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
   <!-- Bedrijfsgegevens voor Google (lokale zoekresultaten) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "NailSalon",
-    "name": "Miss Nails & Spa",
-    "logo": "images/logo.svg",
-    "sameAs": ["https://www.instagram.com/missnailswoensel35a/", "https://www.facebook.com/inwoensel/"],
-    "telephone": "+31643834535",
-    "email": "missnails.018@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Winkelcentrum Woensel 35a",
-      "postalCode": "5625 AC",
-      "addressLocality": "Eindhoven",
-      "addressCountry": "NL"
-    },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "10:00", "closes": "18:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "09:30", "closes": "18:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:30", "closes": "20:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "17:00" }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://missnailsandspa.nl/#website",
+        "url": "https://missnailsandspa.nl/",
+        "name": "Miss Nails & Spa",
+        "inLanguage": "nl-NL",
+        "publisher": {
+          "@id": "https://missnailsandspa.nl/#salon"
+        }
+      },
+      {
+        "@type": "NailSalon",
+        "@id": "https://missnailsandspa.nl/#salon",
+        "name": "Miss Nails & Spa",
+        "url": "https://missnailsandspa.nl/",
+        "logo": "https://missnailsandspa.nl/images/icon-512.png",
+        "image": [
+          "https://missnailsandspa.nl/images/deel-afbeelding.jpg",
+          "https://missnailsandspa.nl/images/hero.webp"
+        ],
+        "telephone": "+31643834535",
+        "email": "missnails.018@gmail.com",
+        "priceRange": "€2 - €58",
+        "currenciesAccepted": "EUR",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Winkelcentrum Woensel 35a",
+          "postalCode": "5625 AC",
+          "addressLocality": "Eindhoven",
+          "addressRegion": "Noord-Brabant",
+          "addressCountry": "NL"
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Miss+Nails+%26+Spa+Winkelcentrum+Woensel+35a+Eindhoven",
+        "areaServed": {
+          "@type": "City",
+          "name": "Eindhoven"
+        },
+        "sameAs": [
+          "https://www.instagram.com/missnailswoensel35a/"
+        ],
+        "description": "Nagelstudio in Winkelcentrum Woensel, Eindhoven. Gellak vanaf € 22, BIAB € 35, acrylnagels vanaf € 40, manicure en pedicure. Boek eenvoudig via WhatsApp.",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Monday",
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Tuesday",
+              "Wednesday",
+              "Thursday"
+            ],
+            "opens": "09:30",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Friday",
+            "opens": "09:30",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:30",
+            "closes": "17:00"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Behandelingen",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gellak",
+                "url": "https://missnailsandspa.nl/gellak/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "BIAB",
+                "url": "https://missnailsandspa.nl/biab/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Acryl- en gelnagels",
+                "url": "https://missnailsandspa.nl/acrylnagels/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Nail art",
+                "url": "https://missnailsandspa.nl/nail-art/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Manicure",
+                "url": "https://missnailsandspa.nl/manicure/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Pedicure",
+                "url": "https://missnailsandspa.nl/pedicure/"
+              }
+            }
+          ]
+        }
+      }
     ]
   }
   </script>
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Italianno&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+  <!-- Belangrijkste bestanden alvast laden -->
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/playfair.woff2" crossorigin>
+  <link rel="preload" as="image" href="images/hero-480.webp" imagesrcset="images/hero-480.webp 480w, images/hero-800.webp 800w, images/hero.webp 1500w" imagesizes="(min-width: 1024px) 325px, 57vw" fetchpriority="high">
+  <link rel="preconnect" href="https://images.unsplash.com">
 
-  <!-- Libraries (CSS) -->
-  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
-
-  <!-- Eigen stijl -->
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="vendor/glightbox.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Merk-iconen (lijn-iconen komen van Lucide) -->
+  <!-- Iconen: merk-iconen en lijn-iconen (Lucide) -->
   <svg class="sr-only" aria-hidden="true">
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" /> <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" /> <circle cx="7" cy="17" r="2" /> <path d="M9 17h6" /> <circle cx="17" cy="17" r="2" /></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></symbol>
+    <symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" /> <path d="m9 15-1-1" /> <path d="m15 15 1-1" /> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" /> <path d="m8 19-2 3" /> <path d="m16 19 2 3" /></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></symbol>
     <symbol id="icon-whatsapp" viewBox="0 0 24 24">
       <path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-3 5.5c.3-.3.8-.3 1 .1l1 2c.1.3 0 .6-.2.8l-.6.6c.5 1.1 1.4 2 2.5 2.5l.6-.6c.2-.2.5-.3.8-.2l2 1c.4.2.4.7.1 1l-.8.8c-.6.6-1.6.8-2.4.4a9 9 0 0 1-4.6-4.6c-.4-.8-.2-1.8.4-2.4z"/>
     </symbol>
@@ -100,12 +235,10 @@
     <section class="hero" id="home">
       <div class="container hero__inner">
         <div class="hero__content">
-          <p class="eyebrow" data-hero>Nagelstudio in Eindhoven</p>
-          <h1 class="hero__title" data-hero>Jouw nagels, <span class="text-accent">ons kunstwerk</span></h1>
+          <h1 class="hero__title" data-hero><span class="eyebrow hero__eyebrow">Nagelstudio in Eindhoven</span> Jouw nagels, <span class="text-accent">ons kunstwerk</span></h1>
           <p class="hero__text" data-hero>
-            Bij Miss Nails &amp; Spa is een behandeling meer dan mooie nagels. Het is een moment voor jezelf.
-            Van strakke gellak tot creatieve nail art: wij combineren vakmanschap, hygiëne en
-            premium producten voor nagels waar je blij van wordt.
+            Miss Nails &amp; Spa is je nagelstudio in Winkelcentrum Woensel. Van strakke gellak en stevige BIAB tot
+            acrylnagels, nail art, manicure en pedicure: jij kiest wat bij je past en wij nemen de tijd voor je nagels.
           </p>
           <div class="hero__actions" data-hero>
             <a href="#boeken" class="btn btn--primary">Afspraak maken</a>
@@ -113,7 +246,7 @@
           </div>
           <div class="hero__rating" data-hero>
             <div class="stars" aria-hidden="true">
-              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star" class="star--empty"></i>
+              <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon star--empty" aria-hidden="true"><use href="#i-star"/></svg>
             </div>
             <p><strong>3,9 / 5</strong> uit 170+ Google reviews</p>
           </div>
@@ -122,13 +255,13 @@
         <div class="hero__media" aria-hidden="true">
           <div class="hero__ring"></div>
           <figure class="hero__img hero__img--main" data-hero-img>
-            <img src="images/hero.webp" width="1500" height="1500" alt="">
+            <img src="images/hero.webp" srcset="images/hero-480.webp 480w, images/hero-800.webp 800w, images/hero.webp 1500w" sizes="(min-width: 1024px) 325px, 57vw" width="1500" height="1500" fetchpriority="high" alt="">
           </figure>
           <figure class="hero__img hero__img--small" data-hero-img>
-            <img src="images/hero-small.webp" width="736" height="736" alt="">
+            <img src="images/hero-small.webp" srcset="images/hero-small-480.webp 480w, images/hero-small.webp 736w" sizes="(min-width: 1024px) 230px, 41vw" width="736" height="736" alt="">
           </figure>
           <div class="hero__badge" data-hero-img>
-            <i data-lucide="sparkles"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>
             <span>Nieuw: BIAB</span>
           </div>
         </div>
@@ -141,31 +274,17 @@
       <div class="container about__inner">
         <div class="about__content" data-reveal>
           <p class="eyebrow">Over ons</p>
-          <h2 class="section__title">De kunst van <span class="text-accent">mooie nagels</span></h2>
+          <h2 class="section__title">Je nagelsalon in <span class="text-accent">Winkelcentrum Woensel</span></h2>
           <p>
             Bij Miss Nails &amp; Spa geloven we dat schoonheid een beleving is. Onze studio in Winkelcentrum Woensel in
             Eindhoven is een plek om te ontspannen, bij te praten en met een glimlach weer naar buiten te gaan.
           </p>
           <p>
-            Ons team van gediplomeerde nagelstylistes werkt uitsluitend met hoogwaardige, vegan en
-            HEMA-vrije producten. Alle instrumenten worden na iedere klant gesteriliseerd, zodat jij
-            zorgeloos kunt genieten.
+            Je kunt bij ons terecht voor <a class="text-link" href="gellak/">gellak</a>, <a class="text-link" href="biab/">BIAB</a>,
+            <a class="text-link" href="acrylnagels/">acryl- en gelnagels</a>, <a class="text-link" href="nail-art/">nail art</a>,
+            <a class="text-link" href="manicure/">manicure</a> en <a class="text-link" href="pedicure/">pedicure</a>.
+            Ook wenkbrauwen of bovenlip waxen en wimpers verven kan. Op nagels geven we een week garantie.
           </p>
-
-          <ul class="stats" data-stagger>
-            <li class="stat">
-              <span class="stat__number" data-count="8">0</span><span class="stat__suffix">+</span>
-              <span class="stat__label">Jaar ervaring</span>
-            </li>
-            <li class="stat">
-              <span class="stat__number" data-count="2500">0</span><span class="stat__suffix">+</span>
-              <span class="stat__label">Blije klanten</span>
-            </li>
-            <li class="stat">
-              <span class="stat__number" data-count="4">0</span>
-              <span class="stat__label">Nagelstylistes</span>
-            </li>
-          </ul>
 
           <a href="#diensten" class="btn btn--outline">Bekijk onze diensten</a>
         </div>
@@ -175,7 +294,7 @@
             <img src="images/over-ons-1.webp" width="585" height="1024" loading="lazy" alt="Amandelvormige nagels met groene ombré en glitterlijnen">
           </figure>
           <figure class="about__img about__img--front" data-parallax="40">
-            <img src="images/over-ons-2.webp" width="1024" height="1277" loading="lazy" alt="Lange amandelnagels met lichtgroene jade-marmer look">
+            <img src="images/over-ons-2.webp" srcset="images/over-ons-2-640.webp 640w, images/over-ons-2.webp 1024w" sizes="(min-width: 1024px) 290px, 52vw" width="1024" height="1277" loading="lazy" alt="Lange amandelnagels met lichtgroene jade-marmer look">
           </figure>
           <p class="about__script" aria-hidden="true">Verwen jezelf...</p>
         </div>
@@ -188,63 +307,63 @@
       <div class="container">
         <header class="section__header" data-reveal>
           <p class="eyebrow">Onze diensten</p>
-          <h2 class="section__title">Transformeer je look bij <span class="text-accent">Miss Nails</span></h2>
+          <h2 class="section__title">Nagelbehandelingen in <span class="text-accent">Eindhoven</span></h2>
           <p class="section__intro">Van een frisse manicure tot opvallende nail art: elke behandeling wordt afgestemd op jouw stijl en nagels.</p>
         </header>
 
         <div class="services__grid" data-stagger>
           <article class="service-card">
             <div class="service-card__img">
-              <img src="images/gellak.webp" width="1000" height="1000" loading="lazy" alt="Korte ronde nagels met olijfgroene gellak en French tips met gouden lijn">
+              <img src="images/gellak.webp" srcset="images/gellak-640.webp 640w, images/gellak.webp 1000w" sizes="(min-width: 1024px) 440px, (min-width: 768px) 55vw, 110vw" width="1000" height="1000" loading="lazy" alt="Korte ronde nagels met olijfgroene gellak en French tips met gouden lijn">
             </div>
-            <h3 class="service-card__title">Gellak</h3>
+            <h3 class="service-card__title"><a href="gellak/">Gellak</a></h3>
             <p>Glanzende kleur die tot drie weken mooi blijft. Inclusief nagelverzorging en vijlen in model.</p>
-            <a href="#prijzen" class="link-arrow">Bekijk prijzen <i data-lucide="arrow-right"></i></a>
+            <a href="gellak/" class="link-arrow">Meer over gellak <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           </article>
 
           <article class="service-card">
             <div class="service-card__img">
-              <img src="images/biab.webp" width="683" height="1024" loading="lazy" alt="Amandelvormige BIAB-nagels in pastelkleuren: lila, blauw, mint, geel en perzik">
+              <img src="images/biab.webp" srcset="images/biab-640.webp 640w, images/biab.webp 683w" sizes="(min-width: 1024px) 440px, (min-width: 768px) 55vw, 110vw" width="683" height="1024" loading="lazy" alt="Amandelvormige BIAB-nagels in pastelkleuren: lila, blauw, mint, geel en perzik">
             </div>
-            <h3 class="service-card__title">BIAB</h3>
+            <h3 class="service-card__title"><a href="biab/">BIAB</a></h3>
             <p>Builder in a bottle versterkt je eigen nagels, zodat ze langer en sterker kunnen groeien.</p>
-            <a href="#prijzen" class="link-arrow">Bekijk prijzen <i data-lucide="arrow-right"></i></a>
+            <a href="biab/" class="link-arrow">Meer over BIAB <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           </article>
 
           <article class="service-card">
             <div class="service-card__img">
-              <img src="images/acryl-gel-extensions.webp" width="1206" height="1206" loading="lazy" alt="Amandelvormige nagels met mintgroene chrome French tips en gouden sterren">
+              <img src="images/acryl-gel-extensions.webp" srcset="images/acryl-gel-extensions-640.webp 640w, images/acryl-gel-extensions.webp 1206w" sizes="(min-width: 1024px) 440px, (min-width: 768px) 55vw, 110vw" width="1206" height="1206" loading="lazy" alt="Amandelvormige nagels met mintgroene chrome French tips en gouden sterren">
             </div>
-            <h3 class="service-card__title">Acryl &amp; gel extensions</h3>
+            <h3 class="service-card__title"><a href="acrylnagels/">Acryl &amp; gel extensions</a></h3>
             <p>Lengte en vorm naar wens: van subtiel amandel tot statement-coffin, perfect afgewerkt.</p>
-            <a href="#prijzen" class="link-arrow">Bekijk prijzen <i data-lucide="arrow-right"></i></a>
+            <a href="acrylnagels/" class="link-arrow">Meer over acryl en gel <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           </article>
 
           <article class="service-card">
             <div class="service-card__img">
-              <img src="images/nail-art.webp" width="1254" height="1254" loading="lazy" alt="Amandelvormige nagels met nail art: groene en witte polkadots en French tips">
+              <img src="images/nail-art.webp" srcset="images/nail-art-640.webp 640w, images/nail-art.webp 1254w" sizes="(min-width: 1024px) 440px, (min-width: 768px) 55vw, 110vw" width="1254" height="1254" loading="lazy" alt="Amandelvormige nagels met nail art: groene en witte polkadots en French tips">
             </div>
-            <h3 class="service-card__title">Nail art</h3>
+            <h3 class="service-card__title"><a href="nail-art/">Nail art</a></h3>
             <p>Handgeschilderde designs, chrome, glitter en 3D-details. Neem gerust je inspiratiefoto mee.</p>
-            <a href="#prijzen" class="link-arrow">Bekijk prijzen <i data-lucide="arrow-right"></i></a>
+            <a href="nail-art/" class="link-arrow">Meer over nail art <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           </article>
 
           <article class="service-card">
             <div class="service-card__img">
-              <img src="images/manicure.webp" width="1257" height="835" loading="lazy" alt="Nagelstyliste verzorgt de nagelriemen tijdens een manicure">
+              <img src="images/manicure.webp" srcset="images/manicure-640.webp 640w, images/manicure.webp 1257w" sizes="(min-width: 1024px) 440px, (min-width: 768px) 55vw, 110vw" width="1257" height="835" loading="lazy" alt="Nagelstyliste verzorgt de nagelriemen tijdens een manicure">
             </div>
-            <h3 class="service-card__title">Manicure</h3>
+            <h3 class="service-card__title"><a href="manicure/">Manicure</a></h3>
             <p>Nagelriemen verzorgen, vijlen, polijsten en een ontspannende handmassage met verzorgende olie.</p>
-            <a href="#prijzen" class="link-arrow">Bekijk prijzen <i data-lucide="arrow-right"></i></a>
+            <a href="manicure/" class="link-arrow">Meer over manicure <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           </article>
 
           <article class="service-card">
             <div class="service-card__img">
-              <img src="images/spa-pedicure.webp" width="1024" height="1536" loading="lazy" alt="Verzorgde voeten op een handdoek met pistachegroene gellak en French tips">
+              <img src="images/spa-pedicure.webp" srcset="images/spa-pedicure-640.webp 640w, images/spa-pedicure.webp 1024w" sizes="(min-width: 1024px) 440px, (min-width: 768px) 55vw, 110vw" width="1024" height="1536" loading="lazy" alt="Verzorgde voeten op een handdoek met pistachegroene gellak en French tips">
             </div>
-            <h3 class="service-card__title">Spa pedicure</h3>
+            <h3 class="service-card__title"><a href="pedicure/">Spa pedicure</a></h3>
             <p>Voetbad, scrub, eeltbehandeling en gellak. Heerlijk ontspannen en klaar voor sandalenweer.</p>
-            <a href="#prijzen" class="link-arrow">Bekijk prijzen <i data-lucide="arrow-right"></i></a>
+            <a href="pedicure/" class="link-arrow">Meer over pedicure <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           </article>
         </div>
       </div>
@@ -256,35 +375,35 @@
         <div class="why__content" data-reveal>
           <p class="eyebrow">Waarom Miss Nails</p>
           <h2 class="section__title">Dé plek voor jouw <span class="text-accent">make-over</span></h2>
-          <p>Boost je zelfvertrouwen met een behandeling die helemaal bij jou past.</p>
+          <p>Mooie nagels, duidelijke afspraken en een salon waar je makkelijk binnenloopt.</p>
 
           <ul class="feature-list" data-stagger>
             <li class="feature">
-              <span class="feature__icon"><i data-lucide="award"></i></span>
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg></span>
               <div>
-                <h3>Jarenlange ervaring</h3>
-                <p>Gecertificeerde stylistes die bijblijven met de nieuwste technieken en trends.</p>
+                <h3>Een week garantie</h3>
+                <p>Is er binnen een week iets met je nagels? Laat het ons weten.</p>
               </div>
             </li>
             <li class="feature">
-              <span class="feature__icon"><i data-lucide="shield-check"></i></span>
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg></span>
               <div>
-                <h3>Hygiëne voorop</h3>
-                <p>Gesteriliseerde instrumenten en wegwerpvijlen bij elke behandeling.</p>
+                <h3>Duidelijke prijzen</h3>
+                <p>Alle prijzen staan online, in euro&#39;s en inclusief btw.</p>
               </div>
             </li>
             <li class="feature">
-              <span class="feature__icon"><i data-lucide="leaf"></i></span>
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg></span>
               <div>
-                <h3>Premium &amp; vegan producten</h3>
-                <p>HEMA-vrije gel en producten die je nagels gezond en sterk houden.</p>
+                <h3>Makkelijk bereikbaar</h3>
+                <p>In Winkelcentrum Woensel, met parkeerplaatsen en bushaltes in de buurt.</p>
               </div>
             </li>
             <li class="feature">
-              <span class="feature__icon"><i data-lucide="coffee"></i></span>
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
               <div>
-                <h3>Ontspannen sfeer</h3>
-                <p>Een kopje koffie of thee, fijne muziek en alle tijd voor jou.</p>
+                <h3>Alles op één plek</h3>
+                <p>Van gellak en acryl tot pedicure, wax en wimpers verven.</p>
               </div>
             </li>
           </ul>
@@ -292,7 +411,7 @@
 
         <div class="why__media">
           <figure class="why__img why__img--large" data-parallax="-30">
-            <img src="images/make-over-1.webp" width="1600" height="2018" loading="lazy" alt="Amandelvormige nagels met pistachegroene glittergellak">
+            <img src="images/make-over-1.webp" srcset="images/make-over-1-640.webp 640w, images/make-over-1-960.webp 960w, images/make-over-1.webp 1600w" sizes="(min-width: 1024px) 390px, 70vw" width="1600" height="2018" loading="lazy" alt="Amandelvormige nagels met pistachegroene glittergellak">
           </figure>
           <figure class="why__img why__img--small" data-parallax="30">
             <img src="images/make-over-2.webp" width="570" height="666" loading="lazy" alt="Lange amandelnagels in zachtgeel met parelmoer chrome">
@@ -307,7 +426,7 @@
         <path d="M0 0h1440v30c-120 30-240 50-360 30S840 0 720 20 480 80 360 70 120 20 0 40z"/>
       </svg>
       <div class="promo__bg" aria-hidden="true">
-        <img src="images/promo.webp" width="1920" height="1080" loading="lazy" alt="">
+        <img src="images/promo.webp" srcset="images/promo-960.webp 960w, images/promo.webp 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" alt="">
       </div>
       <div class="container promo__content" data-reveal>
         <p class="eyebrow eyebrow--light">Bent u jarig?</p>
@@ -326,7 +445,7 @@
       <div class="container">
         <header class="section__header" data-reveal>
           <p class="eyebrow">Prijslijst</p>
-          <h2 class="section__title">Eerlijke prijzen, <span class="text-accent">topresultaat</span></h2>
+          <h2 class="section__title">Prijzen van onze <span class="text-accent">nagelstudio</span></h2>
           <p class="section__intro">Alle prijzen zijn in euro&#39;s en inclusief btw. Op nagels geven we een week garantie.</p>
         </header>
 
@@ -409,7 +528,7 @@
         <header class="section__header" data-reveal>
           <p class="eyebrow">Voor &amp; na</p>
           <h2 class="section__title">Zie het <span class="text-accent">verschil</span></h2>
-          <p class="section__intro">Sleep de schuifknop en ontdek wat één afspraak bij Miss Nails doet.</p>
+          <p class="section__intro">Sleep de schuifknop en bekijk per behandeling wat het met je nagels doet.</p>
         </header>
 
         <div class="ba" data-reveal>
@@ -451,7 +570,7 @@
       <div class="container">
         <header class="section__header" data-reveal>
           <p class="eyebrow">Galerij</p>
-          <h2 class="section__title">Ons <span class="text-accent">nail art</span> portfolio</h2>
+          <h2 class="section__title">Inspiratie voor <span class="text-accent">jouw nagels</span></h2>
         </header>
 
         <div class="filters" role="group" aria-label="Filter galerij" data-reveal>
@@ -539,45 +658,18 @@
     <section class="section reviews" id="reviews">
       <div class="deco" aria-hidden="true"><span class="deco__shape deco__shape--blob deco__shape--tr" data-speed="-150"></span><span class="deco__shape deco__shape--dot deco__shape--bl" data-speed="80"></span></div>
       <div class="container">
-        <header class="section__header" data-reveal>
-          <p class="eyebrow">Reviews</p>
-          <h2 class="section__title">Blije klanten, <span class="text-accent">blije wij</span></h2>
-        </header>
-
         <div class="reviews__inner" data-reveal>
           <figure class="reviews__img">
             <img src="https://images.unsplash.com/photo-1588359953494-0c215e3cedc6?auto=format&fit=crop&w=600&h=750&q=75" width="600" height="750" loading="lazy" alt="Handen met verzorgde nagels en gouden ringen">
           </figure>
 
           <div class="reviews__slider">
-            <div class="swiper" id="reviewSwiper">
-              <div class="swiper-wrapper">
-                <blockquote class="swiper-slide review">
-                  <div class="stars" aria-label="5 van 5 sterren"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-                  <p>"Super professioneel en zo creatief! Mijn BIAB zit na vier weken nog perfect. Ik voel me elke keer weer verwend als ik de studio uitloop."</p>
-                  <footer><strong>Fleur</strong> · Eindhoven</footer>
-                </blockquote>
-                <blockquote class="swiper-slide review">
-                  <div class="stars" aria-label="5 van 5 sterren"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-                  <p>"Prachtige nail art precies zoals op mijn inspiratiefoto. Fijne sfeer, lekkere koffie en alles is superschoon."</p>
-                  <footer><strong>Naomi</strong> · Veldhoven</footer>
-                </blockquote>
-                <blockquote class="swiper-slide review">
-                  <div class="stars" aria-label="5 van 5 sterren"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-                  <p>"Snel een afspraak via WhatsApp gemaakt, de dag erna kon ik al terecht. De spa pedicure is echt een aanrader!"</p>
-                  <footer><strong>Linda</strong> · Best</footer>
-                </blockquote>
-                <blockquote class="swiper-slide review">
-                  <div class="stars" aria-label="5 van 5 sterren"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-                  <p>"Al twee jaar vaste klant. Mijn eigen nagels zijn dankzij BIAB sterker dan ooit. Dank je wel, team Miss Nails!"</p>
-                  <footer><strong>Sophie</strong> · Eindhoven</footer>
-                </blockquote>
-              </div>
-            </div>
-            <div class="reviews__controls">
-              <button class="icon-btn" id="reviewPrev" aria-label="Vorige review"><i data-lucide="arrow-left"></i></button>
-              <div class="reviews__pagination"></div>
-              <button class="icon-btn" id="reviewNext" aria-label="Volgende review"><i data-lucide="arrow-right"></i></button>
+            <div class="review">
+              <p class="eyebrow">Reviews</p>
+              <h2 class="section__title">Wat klanten <span class="text-accent">vinden</span></h2>
+              <div class="stars" role="img" aria-label="3,9 van 5 sterren"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon star--empty" aria-hidden="true"><use href="#i-star"/></svg></div>
+              <p class="review__score"><strong>3,9 / 5</strong> uit 170+ Google reviews</p>
+              <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Nails+%26+Spa+Winkelcentrum+Woensel+35a+Eindhoven" target="_blank" rel="noopener">Lees de reviews op Google</a>
             </div>
           </div>
         </div>
@@ -589,10 +681,10 @@
       <div class="deco" aria-hidden="true"><span class="deco__shape deco__shape--ring deco__shape--tl" data-speed="110"></span><span class="deco__shape deco__shape--blob deco__shape--br" data-speed="-130"></span></div>
       <div class="container booking__inner">
         <div class="booking__media" data-reveal="left">
-          <img src="https://images.unsplash.com/photo-1610992015836-7c249d75782d?auto=format&fit=crop&w=700&h=850&q=75" width="700" height="850" loading="lazy" alt="Nagelstyliste aan het werk in de studio">
+          <img src="https://images.unsplash.com/photo-1610992015836-7c249d75782d?auto=format&fit=crop&w=700&h=850&q=75" width="700" height="850" loading="lazy" alt="Nagelstyliste lakt nagels">
           <div class="booking__note">
             <svg class="icon-brand" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
-            <p>Gemiddelde reactietijd: <strong>binnen 1 uur</strong></p>
+            <p>Boek eenvoudig <strong>via WhatsApp</strong></p>
           </div>
         </div>
 
@@ -667,29 +759,29 @@
         <div class="contact__inner">
           <div class="contact__info" data-stagger>
             <div class="info-card">
-              <span class="info-card__icon"><i data-lucide="map-pin"></i></span>
+              <span class="info-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg></span>
               <div>
                 <h3>Adres</h3>
                 <p>Winkelcentrum Woensel 35a<br>5625 AC Eindhoven</p>
-                <a class="link-arrow" href="https://www.google.com/maps/dir/?api=1&destination=Winkelcentrum+Woensel+35a,+5625+AC+Eindhoven" target="_blank" rel="noopener">Plan je route <i data-lucide="arrow-up-right"></i></a>
+                <a class="link-arrow" href="https://www.google.com/maps/dir/?api=1&destination=Winkelcentrum+Woensel+35a,+5625+AC+Eindhoven" target="_blank" rel="noopener">Plan je route <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
               </div>
             </div>
             <div class="info-card">
-              <span class="info-card__icon"><i data-lucide="phone"></i></span>
+              <span class="info-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
               <div>
                 <h3>Telefoon &amp; e-mail</h3>
                 <p><a href="tel:+31643834535">06 43 83 45 35</a><br><a href="mailto:missnails.018@gmail.com">Missnails.018@gmail.com</a></p>
               </div>
             </div>
             <div class="info-card">
-              <span class="info-card__icon"><i data-lucide="car"></i></span>
+              <span class="info-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg></span>
               <div>
                 <h3>Parkeren</h3>
                 <p>Ruime parkeergelegenheid bij Winkelcentrum Woensel. Fietsenstalling vlak bij de ingang.</p>
               </div>
             </div>
             <div class="info-card">
-              <span class="info-card__icon"><i data-lucide="train-front"></i></span>
+              <span class="info-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-train-front"/></svg></span>
               <div>
                 <h3>Openbaar vervoer</h3>
                 <p>Diverse buslijnen stoppen bij Winkelcentrum Woensel, op loopafstand van de salon.</p>
@@ -726,23 +818,23 @@
 
           <div class="accordion" data-stagger>
             <div class="accordion__item">
-              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">Moet ik van tevoren een afspraak maken?<i data-lucide="chevron-down"></i></button></h3>
+              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">Moet ik van tevoren een afspraak maken?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
               <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-1-btn"><div><p>Ja, wij werken op afspraak. Stuur ons een WhatsApp-bericht en we plannen je zo snel mogelijk in. Soms is er last-minute nog plek.</p></div></div>
             </div>
             <div class="accordion__item">
-              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">Hoe lang blijft gellak of BIAB mooi?<i data-lucide="chevron-down"></i></button></h3>
+              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">Hoe lang blijft gellak of BIAB mooi?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
               <div class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-2-btn"><div><p>Gellak blijft gemiddeld 2 tot 3 weken mooi. BIAB 3 tot 4 weken, waarna je kunt laten opvullen.</p></div></div>
             </div>
             <div class="accordion__item">
-              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">Zijn jullie producten veilig voor mijn nagels?<i data-lucide="chevron-down"></i></button></h3>
-              <div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div><p>Absoluut. We werken met HEMA-vrije, vegan producten van professionele merken en verwijderen alles nagelvriendelijk.</p></div></div>
+              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">Geven jullie garantie op nagels?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
+              <div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div><p>Ja, op nagels geven we een week garantie. Is er iets? Stuur ons een WhatsApp-bericht, dan kijken we samen wat nodig is.</p></div></div>
             </div>
             <div class="accordion__item">
-              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">Wat als ik mijn afspraak moet annuleren?<i data-lucide="chevron-down"></i></button></h3>
+              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">Wat als ik mijn afspraak moet annuleren?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
               <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-4-btn"><div><p>Annuleren of verzetten kan kosteloos tot 24 uur van tevoren via WhatsApp. Daarna rekenen we 50% van de behandeling.</p></div></div>
             </div>
             <div class="accordion__item">
-              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">Kan ik pinnen in de studio?<i data-lucide="chevron-down"></i></button></h3>
+              <h3><button class="accordion__trigger" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">Kan ik pinnen in de studio?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
               <div class="accordion__panel" id="faq-5" role="region" aria-labelledby="faq-5-btn"><div><p>Ja, je kunt bij ons pinnen, contactloos betalen en natuurlijk ook contant afrekenen.</p></div></div>
             </div>
           </div>
@@ -760,27 +852,27 @@
       </div>
 
       <div class="insta__grid" data-stagger>
-        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk Miss Nails &amp; Spa op Instagram">
           <img src="https://images.unsplash.com/photo-1748163432725-454f46f68340?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk Miss Nails &amp; Spa op Instagram">
           <img src="https://images.unsplash.com/photo-1735236007245-9dc6e28bbe56?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk Miss Nails &amp; Spa op Instagram">
           <img src="https://images.unsplash.com/photo-1759526997116-c8f4f2431869?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk Miss Nails &amp; Spa op Instagram">
           <img src="https://images.unsplash.com/photo-1770210257340-dc2b0f44642a?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk Miss Nails &amp; Spa op Instagram">
           <img src="https://images.unsplash.com/photo-1630843599725-32ead7671867?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
-        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk post op Instagram">
+        <a class="insta__item" href="https://www.instagram.com/missnailswoensel35a/" target="_blank" rel="noopener" aria-label="Bekijk Miss Nails &amp; Spa op Instagram">
           <img src="https://images.unsplash.com/photo-1688583417770-ff6cc18071dc?auto=format&fit=crop&w=400&h=400&q=70" width="400" height="400" loading="lazy" alt="">
           <span class="insta__overlay" aria-hidden="true"><svg class="icon-brand"><use href="#icon-instagram"/></svg></span>
         </a>
@@ -804,14 +896,16 @@
         </ul>
       </div>
 
-      <nav class="footer__col" aria-label="Footer menu">
-        <h3>Ontdek</h3>
+      <nav class="footer__col" aria-label="Behandelingen">
+        <h3>Behandelingen</h3>
         <ul>
-          <li><a href="#over-ons">Over ons</a></li>
-          <li><a href="#diensten">Diensten</a></li>
+          <li><a href="gellak/">Gellak</a></li>
+          <li><a href="biab/">BIAB</a></li>
+          <li><a href="acrylnagels/">Acryl- en gelnagels</a></li>
+          <li><a href="nail-art/">Nail art</a></li>
+          <li><a href="manicure/">Manicure</a></li>
+          <li><a href="pedicure/">Pedicure</a></li>
           <li><a href="#prijzen">Prijslijst</a></li>
-          <li><a href="#galerij">Galerij</a></li>
-          <li><a href="#faq">Veelgestelde vragen</a></li>
         </ul>
       </nav>
 
@@ -852,16 +946,14 @@
     <span class="float-whatsapp__label">Boek via WhatsApp</span>
   </a>
   <a href="#home" class="back-to-top" id="backToTop" aria-label="Terug naar boven">
-    <i data-lucide="arrow-up"></i>
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
   </a>
 
-  <!-- Libraries (JS) -->
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js" defer></script>
+  <!-- Libraries (lokaal, map vendor/) -->
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="vendor/glightbox.min.js" defer></script>
 
   <!-- Eigen script -->
   <script src="script.js" defer></script>

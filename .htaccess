@@ -1,0 +1,52 @@
+# Instellingen voor de webserver (Apache / DirectAdmin). Upload dit bestand mee.
+Options -Indexes
+ErrorDocument 404 /404.html
+
+# Eén vast adres: altijd https://missnailsandspa.nl (zonder www)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # De map .git en de README horen niet online
+  RewriteRule ^(\.git|README\.md) - [F,L]
+
+  # Laat controles voor het SSL-certificaat met rust
+  RewriteRule ^\.well-known/ - [L]
+
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteCond %{HTTP_HOST} ^(www\.)?missnailsandspa\.nl$ [NC]
+  RewriteRule ^ https://missnailsandspa.nl%{REQUEST_URI} [R=301,L]
+
+  RewriteCond %{HTTP_HOST} ^www\.missnailsandspa\.nl$ [NC]
+  RewriteRule ^ https://missnailsandspa.nl%{REQUEST_URI} [R=301,L]
+
+  # /index.html en / zijn dezelfde pagina: gebruik alleen /
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?]
+  RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+</IfModule>
+
+# Kleinere bestanden versturen
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml
+</IfModule>
+
+# Browsers mogen bestanden bewaren
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 day"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType text/javascript "access plus 1 day"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# Het brandbook is intern: ook de pdf niet in Google tonen
+<IfModule mod_headers.c>
+  <FilesMatch "\.pdf$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
+</IfModule>

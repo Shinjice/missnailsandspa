@@ -11,6 +11,12 @@
    8. Reduced motion
    ========================================================================== */
 
+/* Lettertypes staan lokaal in fonts/ (sneller, en geen gegevens naar Google) */
+@font-face { font-family: "Inter"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("fonts/playfair.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("fonts/playfair-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Italianno"; src: url("fonts/italianno.woff2") format("woff2"); font-display: swap; }
+
 /* 1. DESIGN TOKENS ======================================================== */
 :root {
   /* --- Merkpalet (zachte saliegroentinten) --- */
@@ -317,6 +323,33 @@ figure {
 
 .eyebrow--light {
   color: var(--color-text-on-dark);
+}
+
+.hero__eyebrow {
+  display: table;
+  font-family: var(--font-body);
+  line-height: 1.65;
+}
+
+/* Lijn-iconen (Lucide), als symbool in de pagina zelf */
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.text-link {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.text-link:hover {
+  color: var(--color-primary-dark);
 }
 
 /* Knoppen */
@@ -727,29 +760,6 @@ figure {
 .about__content p {
   color: var(--color-text-muted);
   margin-bottom: var(--space-2);
-}
-
-.stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-4);
-  margin-block: var(--space-4);
-}
-
-.stat__number,
-.stat__suffix {
-  font-family: var(--font-heading);
-  font-size: var(--fs-2xl);
-  line-height: 1;
-  color: var(--color-text);
-  font-variant-numeric: tabular-nums;
-}
-
-.stat__label {
-  display: block;
-  margin-top: 0.4rem;
-  font-size: var(--fs-sm);
-  color: var(--color-text-muted);
 }
 
 .about__media {
@@ -1508,7 +1518,7 @@ figure {
   margin-bottom: var(--space-2);
 }
 
-.review p {
+.review p:not(.eyebrow) {
   font-family: var(--font-heading);
   font-size: var(--fs-lg);
   line-height: 1.6;
@@ -1524,30 +1534,8 @@ figure {
   color: var(--color-text);
 }
 
-.reviews__controls {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
-  margin-top: var(--space-3);
-}
-
-.reviews__pagination {
-  display: flex;
-  gap: 0.4rem;
-  width: auto !important;
-}
-
-.reviews__pagination .swiper-pagination-bullet {
-  width: 10px;
-  height: 10px;
-  margin: 0 !important;
-  background: var(--color-primary);
-  opacity: 0.3;
-}
-
-.reviews__pagination .swiper-pagination-bullet-active {
-  opacity: 1;
+.review p.review__score:not(.eyebrow) {
+  font-size: var(--fs-xl);
 }
 
 /* --- Boeken --- */
@@ -1965,6 +1953,146 @@ figure {
   color: var(--color-primary);
 }
 
+/* --- Behandelpagina's (gellak/, biab/, ...) --- */
+.page-hero {
+  padding-top: calc(var(--header-height) + var(--space-3));
+  padding-bottom: var(--space-6);
+}
+
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: 0.5rem;
+}
+
+.breadcrumb a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.page-hero__inner {
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+  margin-top: var(--space-4);
+}
+
+.page-hero__title {
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 3.75rem);
+  margin-bottom: var(--space-3);
+}
+
+.page-hero__text {
+  max-width: 56ch;
+  margin-bottom: var(--space-4);
+  font-size: var(--fs-lg);
+  color: var(--color-text-muted);
+}
+
+.page-hero__img {
+  max-width: 480px;
+  width: 100%;
+  margin-inline: auto;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-arch);
+  box-shadow: var(--shadow-lg);
+}
+
+.page-hero__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section--white {
+  background: var(--color-surface);
+}
+
+.section--alt {
+  background: var(--color-surface-alt);
+}
+
+.article {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.article h2 {
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-1);
+}
+
+.article p + p {
+  margin-top: var(--space-2);
+}
+
+.article p,
+.article li {
+  color: var(--color-text-muted);
+}
+
+.article ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.article li + li {
+  margin-top: 0.4rem;
+}
+
+.narrow {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.narrow .section__title {
+  margin-bottom: var(--space-3);
+}
+
+.price-note {
+  margin-top: var(--space-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  padding: 0;
+}
+
+.related a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  border: 1.5px solid var(--color-primary);
+  border-radius: 999px;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.related a:hover {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.visit p {
+  margin-bottom: var(--space-3);
+  color: var(--color-text-muted);
+}
+
 /* 6. ZWEVENDE KNOPPEN ===================================================== */
 .float-whatsapp {
   position: fixed;
@@ -2149,6 +2277,16 @@ figure {
 
   .hero__inner {
     grid-template-columns: 1.05fr 1fr;
+  }
+
+  .page-hero__inner {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-7);
+  }
+
+  .article {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-5) var(--space-6);
   }
 
   .about__inner,

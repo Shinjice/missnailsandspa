@@ -1,8 +1,9 @@
 /* ==========================================================================
    Miss Nails & Spa — script
-   Libraries: Lucide (iconen), GSAP + ScrollTrigger (animaties),
-   Lenis (smooth scroll), Swiper (reviews), GLightbox (galerij)
-   Elke library is optioneel: laadt een CDN niet, dan blijft de site werken.
+   Libraries (in de map vendor/): GSAP + ScrollTrigger (animaties),
+   Lenis (smooth scroll), GLightbox (galerij)
+   Elke library is optioneel: laadt er een niet, dan blijft de site werken.
+   Dit script draait op de homepage en op alle behandelpagina's.
    ========================================================================== */
 
 /* ---------- Instellingen: pas deze aan voor jouw salon ---------- */
@@ -19,18 +20,15 @@ const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)]
 let lenis = null;
 
 document.addEventListener("DOMContentLoaded", () => {
-  initIcons();
   initSmoothScroll();
   initHeader();
   initMobileMenu();
   initAnchorLinks();
   initActiveNav();
   initAnimations();
-  initCounters();
   initTabs();
   initGallery();
   initBeforeAfter();
-  initReviews();
   initOpeningHours();
   initAccordion();
   initBookingForm();
@@ -38,12 +36,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initBackToTop();
   $("#year").textContent = new Date().getFullYear();
 });
-
-/* ---------- Iconen ---------- */
-function initIcons() {
-  if (!window.lucide) return;
-  window.lucide.createIcons({ attrs: { "aria-hidden": "true", "stroke-width": 1.75 } });
-}
 
 /* ---------- Smooth scroll (Lenis) ---------- */
 function initSmoothScroll() {
@@ -151,7 +143,8 @@ function initAnchorLinks() {
 
 /* ---------- Actieve menu-link ---------- */
 function initActiveNav() {
-  const links = $$(".nav__link");
+  // Alleen links binnen deze pagina (op behandelpagina's verwijst het menu naar de homepage)
+  const links = $$('.nav__link[href^="#"]');
   const sections = links.map((link) => $(link.getAttribute("href"))).filter(Boolean);
 
   const observer = new IntersectionObserver(
@@ -179,15 +172,15 @@ function initAnimations() {
   gsap.registerPlugin(ScrollTrigger);
 
   animateScrollProgress(gsap);
-  animateHero(gsap);
+  if ($(".hero")) animateHero(gsap);
   animateTitles(gsap);
   animateEyebrows(gsap);
   animateReveals(gsap);
   animateStaggers(gsap);
   animateImageReveals(gsap);
-  animateGallery(gsap, ScrollTrigger);
+  if ($(".gallery__item")) animateGallery(gsap, ScrollTrigger);
   animateParallax(gsap);
-  animatePromo(gsap);
+  if ($(".promo")) animatePromo(gsap);
 
   // Herbereken posities zodra alle afbeeldingen geladen zijn
   window.addEventListener("load", () => ScrollTrigger.refresh());
@@ -205,6 +198,7 @@ const whileVisible = (trigger) => ({ trigger, start: "top bottom", end: "bottom 
 function splitWords(element) {
   [...element.childNodes].forEach((node) => {
     if (node.nodeType === Node.ELEMENT_NODE) {
+      if (node.matches(".eyebrow")) return; // klein label boven de titel blijft één geheel
       splitWords(node);
       return;
     }
@@ -395,6 +389,7 @@ function animateParallax(gsap) {
   });
 
   // Instagram-foto's golven: om en om een andere snelheid
+  if (!$(".insta__grid")) return;
   gsap.fromTo(".insta__item:nth-child(odd)", { y: 24 }, { y: -24, ease: "none", scrollTrigger: whileVisible(".insta__grid") });
   gsap.fromTo(".insta__item:nth-child(even)", { y: -12 }, { y: 12, ease: "none", scrollTrigger: whileVisible(".insta__grid") });
 }
@@ -407,40 +402,6 @@ function animatePromo(gsap) {
     ease: "none",
     scrollTrigger: { trigger: ".promo", start: "top bottom", end: "center center", scrub: true },
   });
-}
-
-/* ---------- Tellers ---------- */
-function initCounters() {
-  const counters = $$("[data-count]");
-  const format = (value) => Math.round(value).toLocaleString("nl-NL");
-
-  const run = (el) => {
-    const end = Number(el.dataset.count);
-    if (!window.gsap || prefersReducedMotion) {
-      el.textContent = format(end);
-      return;
-    }
-    const state = { value: 0 };
-    window.gsap.to(state, {
-      value: end,
-      duration: 2,
-      ease: "power2.out",
-      onUpdate: () => (el.textContent = format(state.value)),
-    });
-  };
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        run(entry.target);
-        observer.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.6 }
-  );
-
-  counters.forEach((counter) => observer.observe(counter));
 }
 
 /* ---------- Prijslijst tabs ---------- */
@@ -486,6 +447,7 @@ function initTabs() {
 function initGallery() {
   const buttons = $$(".filters__btn");
   const items = $$(".gallery__item");
+  if (!items.length) return;
   let lightbox = null;
 
   const buildLightbox = () => {
@@ -527,31 +489,6 @@ function initGallery() {
   buildLightbox();
 }
 
-/* ---------- Reviews slider ---------- */
-function initReviews() {
-  if (!window.Swiper) return;
-
-  const swiper = new window.Swiper("#reviewSwiper", {
-    loop: true,
-    speed: 600,
-    spaceBetween: 24,
-    autoHeight: true,
-    autoplay: prefersReducedMotion ? false : { delay: 6000, pauseOnMouseEnter: true, disableOnInteraction: false },
-    navigation: { prevEl: "#reviewPrev", nextEl: "#reviewNext" },
-    pagination: { el: ".reviews__pagination", clickable: true },
-    keyboard: { enabled: true, onlyInViewport: true },
-    a11y: {
-      prevSlideMessage: "Vorige review",
-      nextSlideMessage: "Volgende review",
-      paginationBulletMessage: "Ga naar review {{index}}",
-      slideLabelMessage: "Review {{index}} van {{slidesLength}}",
-    },
-  });
-
-  // Stop automatisch afspelen zodra iemand met het toetsenbord navigeert
-  $(".reviews__slider").addEventListener("focusin", () => swiper.autoplay?.stop());
-}
-
 /* ---------- Openingstijden: vandaag + open/gesloten ---------- */
 
 // Koopzondag = eerste of laatste zondag van de maand
@@ -571,6 +508,7 @@ function hoursFor(date) {
 
 function initOpeningHours() {
   const status = $("#hoursStatus");
+  if (!status) return;
   const dayNames = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
 
   // Huidige tijd in Nederland, ongeacht de tijdzone van de bezoeker
@@ -728,6 +666,7 @@ function initWhatsAppLinks() {
 /* ---------- Boekingsformulier → WhatsApp ---------- */
 function initBookingForm() {
   const form = $("#bookingForm");
+  if (!form) return;
   const dateInput = $("#bookDate");
 
   // Geen datums in het verleden
